@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T06:33:26.394Z",
-  "projectsCheckedAt": "2026-11-28T06:33:26.394Z",
+  "updatedAt": "2026-11-29T05:53:35.208Z",
+  "projectsCheckedAt": "2026-11-29T05:53:35.208Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,7 +54,7 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-11-28T06:33:26.394Z",
+    "checkedAt": "2026-11-29T05:53:35.208Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
@@ -68,30 +68,30 @@
       "rank": 1
     },
     {
+      "id": "10b371474af73c94",
+      "title": "포스코이앤씨, AI로 건설현장 바꾼다…품질·안전·업무 자동화 확대 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aR2dBVk5HVVU2bzNUbm1DVU9kb25vdnJYY2dzLVNfX01tVi1uVEVjVEVTWm5NU3hDZHJDeEpsN2FXdVlCdjBweE5HQ3A2OW9KVlJfaVNKSVVSSGM?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "포스코이앤씨, AI로 건설현장 바꾼다…품질·안전·업무 자동화 확대 뉴스1",
+      "publishedAt": "2026-11-27T22:05:00.000Z",
+      "rank": 2
+    },
+    {
+      "id": "4b8d1850f2313864",
+      "title": "Fifth Yan'an Forum on Rural Development Explores AI's Role in Agriculture and Rural Industries - KIPOST",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YWRtLXdiOExTMm1uQTRHS0ZMSkNoS0FiclJhS2ppOFJPWXZMZU1rRWVsSmpWUFRhVU5DcVc4RUNzbEltWVRiVmNycF9tRFN5ZEg3RnFpYXRKRWstT2VtUFNCRHpkOUI10gFsQVVfeXFMUHZjTXZ3RFlWM3dsQ0taLXBydUh3bXg4RXBjcG44RmZuZlJuWGMySUlkbTNIdUtGWGh2Q05OS25FODlRTjF5cXd3dko5Ry0wWVZkYjdMWW5XTXV4M1JUaGhxVHpfRjJ6ZFhsZjRU?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "Fifth Yan'an Forum on Rural Development Explores AI's Role in Agriculture and Rural Industries KIPOST",
+      "publishedAt": "2026-11-27T10:21:00.000Z",
+      "rank": 3
+    },
+    {
       "id": "b6447365eb6ff268",
       "title": "트루밸류, AI 시대 '성장 데이터' 표준 연구 추진 - 머니투데이 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15U3BHRll4OVFSaEY2ZklZdE9YY2MwbGxncFFiOW9KZDJTSDZNMU15YUxxU2pBVjNQcWEtOW5sZlk0UkYyYlMxQ0FMVGtlLWpwT2tZNDc2R2czS1hYLU4zMWNhcmhneTB3UUsxay0zbnV4Z9IBckFVX3lxTE15U3BHRll4OVFSaEY2ZklZdE9YY2MwbGxncFFiOW9KZDJTSDZNMU15YUxxU2pBVjNQcWEtOW5sZlk0UkYyYlMxQ0FMVGtlLWpwT2tZNDc2R2czS1hYLU4zMWNhcmhneTB3UUsxay0zbnV4Zw?oc=5",
       "source": "Google News: data quality standard",
       "summary": "트루밸류, AI 시대 '성장 데이터' 표준 연구 추진 - 머니투데이 머니투데이",
       "publishedAt": "2026-11-27T08:18:48.000Z",
-      "rank": 2
-    },
-    {
-      "id": "9e78425eec71473f",
-      "title": "한중일, 충남서 AI·생태·평화 해법 모색 ‘환황해 포럼’ 개최 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yeXZiMVAyTkoyV21NMTJpVWlFZFF4X19iQV9rVjBvUzZlck1JUzVadVB3TlZ5aXNoVWtTX2x0RXAzdw?oc=5",
-      "source": "Google News: Trustworthy AI",
-      "summary": "한중일, 충남서 AI·생태·평화 해법 모색 ‘환황해 포럼’ 개최 브레이크뉴스",
-      "publishedAt": "2026-11-27T07:05:10.000Z",
-      "rank": 3
-    },
-    {
-      "id": "ea58b0344b536cb3",
-      "title": "광주도시공사, 전국 도시개발공사 최초 'ISO 41001' 국제인증 획득 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xUllqMzA2enFaRkh5ZXlZTkhzeHItaVZkY2ROTjh6SUdwMWstSkdXeFhCdkZrTUp3SFVRdGdoeGluT3VwZDd3Sg?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "광주도시공사, 전국 도시개발공사 최초 'ISO 41001' 국제인증 획득 브레이크뉴스",
-      "publishedAt": "2026-11-26T21:16:00.000Z",
       "rank": 4
     },
     {
@@ -122,16 +122,34 @@
       "rank": 7
     },
     {
-      "id": "1ddde2221f8ff3a7",
-      "title": "AI 산업 대전환, 국제표준이 경쟁력 좌우…에이전틱·피지컬 AI 표준화 본격화 - 에너지데일리",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2Qi03NXl3YUtrdUxsNXJjMWJUYmlCNFhLbGZuSlFFLTNWU2ZmZ1dqc2N0cDVsbXlXYy1kM1gzTjR3ZGtGZ29jOWkzX29RanRpZE42d2Zia25mU09PYW5GODRLdlVodWl4WjVCRk1UZWxlZw?oc=5",
-      "source": "Google News: AI standardization",
-      "summary": "AI 산업 대전환, 국제표준이 경쟁력 좌우…에이전틱·피지컬 AI 표준화 본격화 에너지데일리",
-      "publishedAt": "2026-11-26T23:05:24.000Z",
+      "id": "2d08e8bc82f44ad8",
+      "title": "두나무, ‘ISO/IEC 42001’ 인증 획득…AI 관리 체계 강화 - 1코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxbGp0TGcyaDFxd25rN3ZBYVZ6ajNUUFFTamhmYmxqTmFvb3llWHozTF9YNGo0dDBVM0d6bFpHUVdMa3g0aTlPV24wRmJIVjZXYTBzU1BGMEduclY2RXNObnFBRk10bnRlRGVLVjdWQlI?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "두나무, ‘ISO/IEC 42001’ 인증 획득…AI 관리 체계 강화 1코노미뉴스",
+      "publishedAt": "2026-11-26T05:24:37.000Z",
       "rank": 8
     }
   ],
   "videos": [
+    {
+      "id": "248a3244d42d3d87",
+      "title": "Huang Is Worth Up to $10 Trillion to the Market, Ives Says",
+      "url": "https://www.youtube.com/watch?v=55ItA1Tdntw",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/55ItA1Tdntw/hqdefault.jpg",
+      "publishedAt": "2026-11-27T18:19:35.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "886835556a5cfa28",
+      "title": "DeepMind’s New AI Just Changed The AI Race",
+      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+      "channel": "Two Minute Papers",
+      "thumbnail": "https://i.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg",
+      "publishedAt": "2026-11-27T08:42:30.000Z",
+      "viewCount": 0
+    },
     {
       "id": "eefb5703c5269aab",
       "title": "Will the Nvidia Saga Stunt Chinese AI?",
@@ -139,6 +157,24 @@
       "channel": "Bloomberg Technology",
       "thumbnail": "https://i.ytimg.com/vi/6dMLvXUehnU/hqdefault.jpg",
       "publishedAt": "2026-11-27T06:12:10.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "4dc4519c4c3b7029",
+      "title": "You had us at Deployed",
+      "url": "https://www.youtube.com/watch?v=C6DENY3rgqg",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/C6DENY3rgqg/hqdefault.jpg",
+      "publishedAt": "2026-11-25T23:50:43.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "04580c5b1e4653db",
+      "title": "5 developer tips for working with Gemini 4",
+      "url": "https://www.youtube.com/watch?v=WN5O4vWCa54",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/WN5O4vWCa54/hqdefault.jpg",
+      "publishedAt": "2026-11-25T20:00:15.000Z",
       "viewCount": 0
     },
     {
@@ -166,42 +202,6 @@
       "channel": "Bloomberg Technology",
       "thumbnail": "https://i.ytimg.com/vi/sANXOjyaIvw/hqdefault.jpg",
       "publishedAt": "2026-11-25T18:27:03.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "f6661238b5367f70",
-      "title": "Nasdaq 100 Tumbles in ‘Sell First’ Mode",
-      "url": "https://www.youtube.com/watch?v=oMfXWMkavBY",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/oMfXWMkavBY/hqdefault.jpg",
-      "publishedAt": "2026-11-25T18:27:02.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "c133afd65d453ec3",
-      "title": "Mark Answers Your Apple Questions | Power On with Mark Gurman",
-      "url": "https://www.youtube.com/watch?v=S389gT3RMpM",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/S389gT3RMpM/hqdefault.jpg",
-      "publishedAt": "2026-11-25T15:08:17.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "8b6923b6bd19bcd3",
-      "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-      "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
-      "channel": "Two Minute Papers",
-      "thumbnail": "https://i.ytimg.com/vi/hwWlEuI359w/hqdefault.jpg",
-      "publishedAt": "2026-11-25T09:54:23.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "7e827082ebeca360",
-      "title": "Tech Slides as Nvidia, AI Risks Take Center Stage",
-      "url": "https://www.youtube.com/watch?v=FBCnn6nWdVQ",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/FBCnn6nWdVQ/hqdefault.jpg",
-      "publishedAt": "2026-11-24T18:21:11.000Z",
       "viewCount": 0
     }
   ],
