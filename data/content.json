@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T05:53:35.208Z",
-  "projectsCheckedAt": "2026-11-29T05:53:35.208Z",
+  "updatedAt": "2026-11-30T06:32:09.624Z",
+  "projectsCheckedAt": "2026-11-30T06:32:09.624Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,55 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-11-29T05:53:35.208Z",
+    "checkedAt": "2026-11-30T06:32:09.624Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "55f356390816c084",
+      "title": "교통안전공단, 사내 AI 플랫폼 'ISO/IEC 42001' 인증 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tUVhoTEptMUNCRjF1OWFCSE5GZkR4cXFLWXViMHROMmJxeUtKNkQ4VnFsdENheTVfeGlRenNKeW1QbHhTMzNrUWxOWHJna0x1NE4tdXBwbUxDUQ?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "교통안전공단, 사내 AI 플랫폼 'ISO/IEC 42001' 인증 파이낸셜뉴스",
+      "publishedAt": "2026-11-30T05:01:57.000Z",
+      "rank": 1
+    },
+    {
+      "id": "3723e59656d65665",
+      "title": "‘저강도 회복운동’ 개발한 모브플렉스 운영사 온리엘, 국제표준 ISO 9001 품질경영시스템 인증 획득 - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qaHo2SVdxX1I2V0NseDdMd0VYUGQ5SHRfNWF5RVFPanFKMlFGQXNtVHo0R2tmMFRJQW1YOG9vMXFGM1htSG1jUjYtUDVKc0g0SjA3cDJMeU90QWhDSmNva01IWVR1R0I5dllJ0gFvQVVfeXFMTUlOQXFqbHpadmNIUEc2cVVpYUpSdjVjMVJ5cUdfa2cyR3lZdXpwN3d5UmVYRUhma0dfRFplV1liYlpUQTkzd3VWU3l3NWdOOUxfaWJkTzBuYnZjR2I5SXZJZUZsMnM1VU1lMzBIOFcw?oc=5",
+      "source": "Google News: data quality standard",
+      "summary": "‘저강도 회복운동’ 개발한 모브플렉스 운영사 온리엘, 국제표준 ISO 9001 품질경영시스템 인증 획득 뉴스로드",
+      "publishedAt": "2026-11-30T01:48:11.000Z",
+      "rank": 2
+    },
+    {
+      "id": "13d0d671fce4b404",
+      "title": "Korean Auto and Logistics Giants Strengthen Global Supply Chains and Quality Standards [KDF Infrastructure] - 한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50VndPRFZKWXYtNzNpTWlYcjhrc1lEN0hsUlRwVXhwdFZESWVRNWpHeVh6UFhiUjNkVmtXUjZNOHJTcHRTc21sS3haMWMzMUhid19ZbnlmMzY1cnpOaHZUeE5VcGFMS0kxMUE?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "Korean Auto and Logistics Giants Strengthen Global Supply Chains and Quality Standards [KDF Infrastructure] 한국면세뉴스",
+      "publishedAt": "2026-11-29T03:20:50.000Z",
+      "rank": 3
+    },
+    {
+      "id": "19edb60253e8894c",
+      "title": "부광약품, 흑자 후 달라진 성장 전략…자회사 확대·R&D 강화 - 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16bVlxQ1EzMjhDSHRIUFB2cm9NYUJSRWVON3FTZkp4VXV1V1RxZThabkdDaUc2TUVOS2E2TzdEeW54OW91R2VBZjVWSWxYYzFZaWp1M09n?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "부광약품, 흑자 후 달라진 성장 전략…자회사 확대·R&D 강화 데일리팜",
+      "publishedAt": "2026-11-29T21:00:46.000Z",
+      "rank": 4
+    },
+    {
+      "id": "25039fa35db04a62",
+      "title": "[이용약관] 7장. 날개를 달아도 애벌레는 나비가 되지 않는다 - 르몽드디플로마티크",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OUNzcU5rUFVEeXhXQ3R1U0U0LXc3WlhyT3pXVUtoVGNCVVkwZmNwbTd1WXo2b3MyWWNJN0xvZXRCVTdISWo4T2V0N0pCT1QwanNkcUhFcWJfMHZsQVVzd280Z2xkdTFsdXfSAW5BVV95cUxPN0NBejk3TF8zQnFZazNrM0hlejZWMkl1MWNzLWhtLVRxcFplSkItY2RWVUo4OXhWZjBxb2gyX2VnWEJkOVNBbGhVWlpaSFRuZFZvRUV4TVJhdGY2ZzZKRTF4LVRxQkZUdEprSmVzdw?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "[이용약관] 7장. 날개를 달아도 애벌레는 나비가 되지 않는다 르몽드디플로마티크",
+      "publishedAt": "2026-11-29T13:10:00.000Z",
+      "rank": 5
+    },
     {
       "id": "e1d706ef07c52679",
       "title": "AI 자율실험실 구축 가속…R&D 혁신 전략 공유 - 에너지안전신문",
@@ -65,25 +110,7 @@
       "source": "Google News: R&D Strategy",
       "summary": "AI 자율실험실 구축 가속…R&D 혁신 전략 공유 에너지안전신문",
       "publishedAt": "2026-11-28T03:27:41.000Z",
-      "rank": 1
-    },
-    {
-      "id": "10b371474af73c94",
-      "title": "포스코이앤씨, AI로 건설현장 바꾼다…품질·안전·업무 자동화 확대 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aR2dBVk5HVVU2bzNUbm1DVU9kb25vdnJYY2dzLVNfX01tVi1uVEVjVEVTWm5NU3hDZHJDeEpsN2FXdVlCdjBweE5HQ3A2OW9KVlJfaVNKSVVSSGM?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "포스코이앤씨, AI로 건설현장 바꾼다…품질·안전·업무 자동화 확대 뉴스1",
-      "publishedAt": "2026-11-27T22:05:00.000Z",
-      "rank": 2
-    },
-    {
-      "id": "4b8d1850f2313864",
-      "title": "Fifth Yan'an Forum on Rural Development Explores AI's Role in Agriculture and Rural Industries - KIPOST",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YWRtLXdiOExTMm1uQTRHS0ZMSkNoS0FiclJhS2ppOFJPWXZMZU1rRWVsSmpWUFRhVU5DcVc4RUNzbEltWVRiVmNycF9tRFN5ZEg3RnFpYXRKRWstT2VtUFNCRHpkOUI10gFsQVVfeXFMUHZjTXZ3RFlWM3dsQ0taLXBydUh3bXg4RXBjcG44RmZuZlJuWGMySUlkbTNIdUtGWGh2Q05OS25FODlRTjF5cXd3dko5Ry0wWVZkYjdMWW5XTXV4M1JUaGhxVHpfRjJ6ZFhsZjRU?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "Fifth Yan'an Forum on Rural Development Explores AI's Role in Agriculture and Rural Industries KIPOST",
-      "publishedAt": "2026-11-27T10:21:00.000Z",
-      "rank": 3
+      "rank": 6
     },
     {
       "id": "b6447365eb6ff268",
@@ -92,7 +119,7 @@
       "source": "Google News: data quality standard",
       "summary": "트루밸류, AI 시대 '성장 데이터' 표준 연구 추진 - 머니투데이 머니투데이",
       "publishedAt": "2026-11-27T08:18:48.000Z",
-      "rank": 4
+      "rank": 7
     },
     {
       "id": "6d0be0542e8e8f0a",
@@ -101,33 +128,6 @@
       "source": "Google News: ISO IEC AI",
       "summary": "업비트, 인공지능 경영시스템 ‘ISO/IEC 42001’ 인증 획득 CNB뉴스",
       "publishedAt": "2026-11-26T06:40:45.000Z",
-      "rank": 5
-    },
-    {
-      "id": "35d3ddeb7ff2218b",
-      "title": "[게시판] NH농협은행, 금융권 최초 비정형데이터 품질인증 최고등급 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4QlRHZDB1d1h3cWxuWmdteFYyZWpXS3d3S3RXSE5YOTVVbEZQVzZkNFlBWk5SdWxmQ1BCTFBHV1FsaUhwRDB4RGctMU9NVVdGUXBWNDg5ak9BclXSAWBBVV95cUxPZ3NONzdPVTZZUnNnTUNIRmgxekN6dVlyZ0tWLUJ6NW1UQ1ZXNjFZS2tCM0FyOGJCQzJwd1hfdzl3SWstRV9oS0oyeDAxaUZpR2FyTFI5X0ttT1diWVB6cG0?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "[게시판] NH농협은행, 금융권 최초 비정형데이터 품질인증 최고등급 연합뉴스",
-      "publishedAt": "2026-11-27T05:37:52.000Z",
-      "rank": 6
-    },
-    {
-      "id": "175b45d258679641",
-      "title": "한화시스템, 나토 품질인증 획득 ··· 글로벌 방산 경쟁력 강화 - 데이터넷",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TR25SczJTQjZRekxpUGFRN3JSN01yQ2lqczBTNTNDQzVydmRrRmVzeWlfYXNvN2dUNi1WeWswaGVONkZtVlVIaldHMks3al80ODduUGZjams5SUJrdnpkYXJxTTM3ZzdGVGdXYQ?oc=5",
-      "source": "Google News: data quality standard",
-      "summary": "한화시스템, 나토 품질인증 획득 ··· 글로벌 방산 경쟁력 강화 데이터넷",
-      "publishedAt": "2026-11-27T04:17:08.000Z",
-      "rank": 7
-    },
-    {
-      "id": "2d08e8bc82f44ad8",
-      "title": "두나무, ‘ISO/IEC 42001’ 인증 획득…AI 관리 체계 강화 - 1코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxbGp0TGcyaDFxd25rN3ZBYVZ6ajNUUFFTamhmYmxqTmFvb3llWHozTF9YNGo0dDBVM0d6bFpHUVdMa3g0aTlPV24wRmJIVjZXYTBzU1BGMEduclY2RXNObnFBRk10bnRlRGVLVjdWQlI?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "두나무, ‘ISO/IEC 42001’ 인증 획득…AI 관리 체계 강화 1코노미뉴스",
-      "publishedAt": "2026-11-26T05:24:37.000Z",
       "rank": 8
     }
   ],
