@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T20:21:23.506Z",
-  "projectsCheckedAt": "2026-12-02T20:21:23.506Z",
+  "updatedAt": "2026-12-03T23:58:15.456Z",
+  "projectsCheckedAt": "2026-12-03T23:58:15.456Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,46 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-02T20:21:23.506Z",
+    "checkedAt": "2026-12-03T23:58:15.456Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "b6c1491147bc0dde",
+      "title": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증 획득 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtbUtFT2N5S2toYlRyWFQ1N3dsdVlPRWV6MzF5MzdaN1FyUm1JdHBIcWtQNjlWTnIwUUl0UXBsTzFxU1R4RkNJMmVlWkNFcmdxMWJzbGcydGdpaHBpLVpPMVFXNW5UVGFLQTVYVFNDM1NZZjBhSEUyQ1RCbw?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증 획득 비욘드포스트",
+      "publishedAt": "2026-12-03T23:28:55.000Z",
+      "rank": 1
+    },
+    {
+      "id": "d734361d17a7fdda",
+      "title": "풀무원, 국내 식품기업 첫 AI 경영시스템 국제표준 인증 - 공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5TEU1bWNHdUU1TXAxYWtjci1hNG9JMWpwQXUtZFJ6Nzh0WmxnSlpyZ1o5Q3R1Z3k4b1JJV0d6cURxREVnNkdEVVpoaWkxWEFOcnMxemVQckNSUDZVNjE5aHlxZXZqaWpH?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "풀무원, 국내 식품기업 첫 AI 경영시스템 국제표준 인증 공감신문",
+      "publishedAt": "2026-12-03T22:28:20.000Z",
+      "rank": 2
+    },
+    {
+      "id": "9114b68d39b6c5c7",
+      "title": "Tencent Cloud Partners with Beyondsoft to Deliver End-to-End Cloud and AI Solutions for Enterprises - KIPOST",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBseEpWSFBIT3RJS0JjbVVpNUdTUl9VV3M0bEdDRlNRN1gxQU9wYXlzRXVvVkFna1hvc2x5c3ZoeVBBV2VFRFo4NGJlX1VkN2ZyTThoa3VSTmx5bGZseXJBVHBMVmRBVzQt0gFsQVVfeXFMTndNUDN3LUp0bnRYZmpYcGtwRTM2M3Q4QmJJWUtHZlRvWV95aXk3ZzNET1Nxa0dzeXFtYmNfbDFua3ZPdXR0bDFwQkU3djJHZlVUVlNEOXphUDlPQnVXT0xrSk5HVDRLM2c1S0lk?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "Tencent Cloud Partners with Beyondsoft to Deliver End-to-End Cloud and AI Solutions for Enterprises KIPOST",
+      "publishedAt": "2026-12-03T07:00:00.000Z",
+      "rank": 3
+    },
+    {
+      "id": "8158aac5a2fa079a",
+      "title": "OpsNow, which eyed financial sector expansion on the strength of international security certifications, suffers administrator privilege breach; extent of damage 'under investigation' - 뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ONHVhblN2ZWV1Q3M0dmdwaFZ4ckpwRHFsTmdaVjZ3ZFdoVmVocUpoUWlpRWZRWi1qOS1pQWJ6cEtVZWVtN2NrOXoweE0?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "OpsNow, which eyed financial sector expansion on the strength of international security certifications, suffers administrator privilege breach; extent of damage 'under investiga...",
+      "publishedAt": "2026-12-03T06:47:30.000Z",
+      "rank": 4
+    },
     {
       "id": "1ce7b1682f6214bf",
       "title": "Security and Governance, Not Model Quality, Drive AI Results - Seoul Economic Daily",
@@ -65,143 +101,107 @@
       "source": "Google News: AI Data Quality",
       "summary": "Security and Governance, Not Model Quality, Drive AI Results Seoul Economic Daily",
       "publishedAt": "2026-12-02T06:07:06.000Z",
-      "rank": 1
-    },
-    {
-      "id": "89d556da1338bed2",
-      "title": "포티투마루, 소프트웨이브 2026서 공공·국방 특화 에이전틱 AI 플랫폼 공개 - 헬로티",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Xb2tFOXJONWhLSlZpTDlMYkFDV1g1QmpvQVp5dHN4eU5fYVBrZE54MnpHV2k0eG9RNlVYRUdDMUE2cXVrSzRIa1liVWVEOFo2b3ZuOHNra21UM2pFNjY0?oc=5",
-      "source": "Google News: Trustworthy AI",
-      "summary": "포티투마루, 소프트웨이브 2026서 공공·국방 특화 에이전틱 AI 플랫폼 공개 헬로티",
-      "publishedAt": "2026-12-02T08:30:49.000Z",
-      "rank": 2
-    },
-    {
-      "id": "4b34f561ef759aca",
-      "title": "HYBE vows to block bribery and corruption···Obtains international standard certifications - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mMVNwbEtlQ1VjdXdOeXlJSEpvUUtDaHdqTjBjd3ZRbFhzOWZTem90aldSVmNQb1R2Um1pLTVhb01HOFY3QzR4RmM0cU5XeklUb0I0ZnNRT01ZejJlZVJfaFhR?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "HYBE vows to block bribery and corruption···Obtains international standard certifications 스포츠경향",
-      "publishedAt": "2026-12-02T01:32:00.000Z",
-      "rank": 3
-    },
-    {
-      "id": "4df1886ec00ba10d",
-      "title": "KOSA·ETRI, 피지컬 AI 표준화 맞손 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0M0TzJ5SUdsMUdPVy1fb2JRU056N2UtcWg3RjdtN3dmZTVnZlEwbG53X3R6N193SnIzOVp2SmxOVXh4bzBfMTYxTnBOakhzQTJ3eTl5SnJmUzQzS0NXQmhPdEY5VUFKR2JGYjhtSld4Z3F4eUtFZjV1R2NJMFdYLQ?oc=5",
-      "source": "Google News: IT standardization",
-      "summary": "KOSA·ETRI, 피지컬 AI 표준화 맞손 이데일리",
-      "publishedAt": "2026-12-02T07:50:14.000Z",
-      "rank": 4
-    },
-    {
-      "id": "6e407596d07c2a45",
-      "title": "KOSA, ETRI와 AI 기술 표준화 업무협약…산업계 의견 발굴 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KUkIzYVdMTUdaNnNySkcxZUV5Vjl2YXp3V3JfRnRzWEcwend2TjBZTi01Z3h1UXp2N1NJR1lwSjE1N2hNSGcwajVUWDZHUQ?oc=5",
-      "source": "Google News: AI standardization",
-      "summary": "KOSA, ETRI와 AI 기술 표준화 업무협약…산업계 의견 발굴 전자신문",
-      "publishedAt": "2026-12-02T07:32:35.000Z",
       "rank": 5
     },
     {
-      "id": "f3f1bc4a06709a1e",
-      "title": "ETRI, KOSA와 피지컬 AI 표준화·공동연구 협력 - 충청뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zMU5naE1ZNWdTbVd1dXdVQUlHUExYN09Ld1BMVGtEMGpqM3ZCczVlUXZhVzk2a1hBQ1RVbHQtS1VnTnVycDQ1X1RPVUppRmFobHV4SVZzb3lGSmNqTkhjR2wtMnF2VjJzZVdVSw?oc=5",
-      "source": "Google News: AI standardization",
-      "summary": "ETRI, KOSA와 피지컬 AI 표준화·공동연구 협력 충청뉴스",
-      "publishedAt": "2026-12-02T07:28:13.000Z",
+      "id": "4c7848a060b14232",
+      "title": "첫 SK 수펙스 합류 장녀 최윤정, 글로벌 AX 전략·R&D 보폭 넓힌다 - 이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qUGw1R05FVHJPTjdfWVJzdnFHSzcxRmZLeFpKTno4Y3RubUlPZlpBWm1HdVBPc0dkS2lwbWJUcVNPcmZkUERvNE5rcjQ3V0d1NHBKcHhxWWdrbm5qdmV6dndn?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "첫 SK 수펙스 합류 장녀 최윤정, 글로벌 AX 전략·R&D 보폭 넓힌다 이코노미스트",
+      "publishedAt": "2026-12-03T05:30:00.000Z",
       "rank": 6
     },
     {
-      "id": "1eb372eed51b4e0e",
-      "title": "인터엑스 정하일 CTO, '제5회 대한민국 AI·SW 기술인 대상' 한국인공지능·소프트웨어산업협회장상 수상 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nOE9ub3VWaVVUS0Z3VDM1cnFTWW92dVRWaWlhWXl2b0o5VUxYMHYwWUxrRzAyZmlZN2JMd0VyTXIwM091cXZOdHhMeHlZQQ?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "인터엑스 정하일 CTO, '제5회 대한민국 AI·SW 기술인 대상' 한국인공지능·소프트웨어산업협회장상 수상 전자신문",
-      "publishedAt": "2026-12-02T06:31:57.000Z",
+      "id": "ef6d5603021cac5b",
+      "title": "SK하이닉스, 차세대 원천기술 전담 조직 신설…R&D조직 강화 | - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yUFFEc1BaazBqYlVGSnpHYmpONWUySE1oTTBvNFAwOTNqcnQyeUxva1FEMTItOUE0bFhROFRoZzlWLVRpLU1XSmVibmlhLUhZd3Bka29VVUtJb3dQblBjZzJyUEZHN1VEOVNZWEl3Ykd6R2df?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "SK하이닉스, 차세대 원천기술 전담 조직 신설…R&D조직 강화 | 연합인포맥스",
+      "publishedAt": "2026-12-03T04:45:49.000Z",
       "rank": 7
     },
     {
-      "id": "2e6f6c0076943886",
-      "title": "Korea Music Copyright Association takes a hardline stance against unauthorized AI training···to establish fee standards, pursue legal measures, and promote international cooperation - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tb3hJZFp0TVFYV3h1aGo4YWRLemJtUzNyNzdFSTBwYXVhd1BaeHJIWlRJU0JwaFB0U3pIVmxHVlZITnR3YzlWUkI3SUM3Tl9tZGRBNWstWTNYaHd0cU1VRDJ3?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "Korea Music Copyright Association takes a hardline stance against unauthorized AI training···to establish fee standards, pursue legal measures, and promote international coopera...",
-      "publishedAt": "2026-12-01T15:32:00.000Z",
+      "id": "c111fb0bb156c108",
+      "title": "“디지털 기술을 사용하는 것과 치의학을 디지털로 전환하는 것은 다르다” - 덴탈아리랑",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ec0ZRT0lUZFdIYkRDeTRpSE5UOUxrOUJxYV9VcGhXUVAwa1lCYUZ4U0xnY2luNzlMakhPeDVVZHJuTDhKSFJVWC1uZWVFUFZaVGRMa1RBLVNOTHJJU2s3N2FTQVM2TUFFSU9CMjlZcjI?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "“디지털 기술을 사용하는 것과 치의학을 디지털로 전환하는 것은 다르다” 덴탈아리랑",
+      "publishedAt": "2026-12-03T02:57:24.000Z",
       "rank": 8
     }
   ],
   "videos": [
     {
-      "id": "bf7892573a894acc",
-      "title": "Nvidia GPU Prices Defy Market Turmoil: Silicon Data",
-      "url": "https://www.youtube.com/watch?v=zeDk8rOmeNU",
+      "id": "5ebb62aa4107c179",
+      "title": "Sen. Coons Calls for Sec. Lutnick to Resign Over Nvidia Exports",
+      "url": "https://www.youtube.com/watch?v=1luW0qVY49A",
       "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/zeDk8rOmeNU/hqdefault.jpg",
-      "publishedAt": "2026-12-02T18:57:58.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/1luW0qVY49A/hqdefault.jpg",
+      "publishedAt": "2026-12-03T20:02:51.000Z",
       "viewCount": 0
     },
     {
-      "id": "cf81c46c5341e9e8",
-      "title": "Nvidia's AI Grip Holds Despite Turmoil: Franklin Templeton",
-      "url": "https://www.youtube.com/watch?v=ojStzN7XKNM",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/ojStzN7XKNM/hqdefault.jpg",
-      "publishedAt": "2026-12-02T18:54:18.000Z",
+      "id": "3b0c4d9ca652993f",
+      "title": "How doctors and developers are using MedGemma",
+      "url": "https://www.youtube.com/watch?v=GaPpzKrdoLk",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/GaPpzKrdoLk/hqdefault.jpg",
+      "publishedAt": "2026-12-03T20:00:32.000Z",
       "viewCount": 0
     },
     {
-      "id": "28acd8c9ad7c8806",
-      "title": "Nvidia Execs Faces Mounting Scrutiny Over China Chip Exports",
-      "url": "https://www.youtube.com/watch?v=3GKO_RvwLZc",
+      "id": "a8f2824702bdfe8f",
+      "title": "Congress Won't Relent on Nvidia Scrutiny Warns Sen. Todd Young",
+      "url": "https://www.youtube.com/watch?v=sa7uzWoZWyA",
       "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/3GKO_RvwLZc/hqdefault.jpg",
-      "publishedAt": "2026-12-02T18:51:52.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/sa7uzWoZWyA/hqdefault.jpg",
+      "publishedAt": "2026-12-03T20:00:03.000Z",
       "viewCount": 0
     },
     {
-      "id": "785f3240c917da08",
-      "title": "Pentagon's Emil Michael on Nvidia, Anthropic and AI in Warfare",
-      "url": "https://www.youtube.com/watch?v=EGoHsHyrCPg",
+      "id": "e8cd76d8e87a4cb9",
+      "title": "US Needs More Answers From Nvidia, Says Sen. Young",
+      "url": "https://www.youtube.com/watch?v=TaEZGzgGJlY",
       "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/EGoHsHyrCPg/hqdefault.jpg",
-      "publishedAt": "2026-12-02T18:50:38.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TaEZGzgGJlY/hqdefault.jpg",
+      "publishedAt": "2026-12-03T18:51:27.000Z",
       "viewCount": 0
     },
     {
-      "id": "b5dafa9f097d26a6",
-      "title": "How Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+      "id": "ca6450ef4b8b3092",
+      "title": "VC’s Gender Gap is Closing (But Not Fast Enough) with Paige Hendrix Buckner",
+      "url": "https://www.youtube.com/watch?v=IcOA9sLqILQ",
+      "channel": "TechCrunch",
+      "thumbnail": "https://i.ytimg.com/vi/IcOA9sLqILQ/hqdefault.jpg",
+      "publishedAt": "2026-12-03T17:50:41.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "0edb20d2b363c696",
+      "title": "Introducing MedGemma 2",
+      "url": "https://www.youtube.com/watch?v=aZBP6Ay8YX4",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/aZBP6Ay8YX4/hqdefault.jpg",
+      "publishedAt": "2026-12-03T17:13:55.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "99dcba4fc63d8e9c",
+      "title": "What Nvidia’s Top Counsel Revealed About Jensen Huang",
+      "url": "https://www.youtube.com/watch?v=ez7xEO5fHqA",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/ez7xEO5fHqA/hqdefault.jpg",
+      "publishedAt": "2026-12-03T15:10:49.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "e211fd280675eee8",
+      "title": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+      "url": "https://www.youtube.com/watch?v=hAIsY_z8Z28",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/gNIYsfPpNNA/hqdefault.jpg",
-      "publishedAt": "2026-12-02T18:10:30.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "ac72a27509622f34",
-      "title": "Dots are now available to Plus users worldwide.",
-      "url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/p-44TsNnK6A/hqdefault.jpg",
-      "publishedAt": "2026-12-02T14:54:43.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "b749f1f1905c78ac",
-      "title": "Anthropic Expands AWS Partnership With New AI Tools",
-      "url": "https://www.youtube.com/watch?v=PK5g1x5cKOQ",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/PK5g1x5cKOQ/hqdefault.jpg",
-      "publishedAt": "2026-12-02T14:06:36.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "c1410a3bedc2b7be",
-      "title": "Plan your next product launch with Gemini",
-      "url": "https://www.youtube.com/watch?v=g8IyNXDyIoI",
-      "channel": "Google Cloud Tech",
-      "thumbnail": "https://i.ytimg.com/vi/g8IyNXDyIoI/hqdefault.jpg",
-      "publishedAt": "2026-12-02T12:13:57.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/hAIsY_z8Z28/hqdefault.jpg",
+      "publishedAt": "2026-12-03T14:01:35.000Z",
       "viewCount": 0
     }
   ],
