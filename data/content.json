@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T06:18:34.945Z",
-  "projectsCheckedAt": "2026-12-05T06:18:34.945Z",
+  "updatedAt": "2026-12-06T06:02:25.644Z",
+  "projectsCheckedAt": "2026-12-06T06:02:25.644Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,28 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-05T06:18:34.945Z",
+    "checkedAt": "2026-12-06T06:02:25.644Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "117ecd743494459e",
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats - 뉴스와이어",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQ3pCMzJ6R2MxSUpDWG9vSHc3TWtsODQyMjdmYk5Ed1VHZ2NBYzRrUGlvMDdhWkhWY0VxYldRNzQ0MTVqZFRfRS1KZGI1T1VxcDZIeUE3ckJUS2JtMHZz?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats 뉴스와이어",
+      "publishedAt": "2026-12-06T03:15:00.000Z",
+      "rank": 1
+    },
+    {
+      "id": "2b307226334f879e",
+      "title": "[KHARN칸] 윌로펌프, 3년 연속 ‘품질경쟁력우수기업’ 선정 - kharn.kr",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wWVZqVFh6MkJ1eTFXcjhEODMtRDFNUTVfWDJVRGMtNVlxUUlSanRGc2NsQ0YyU19WRkpmNUo5R3U5V2tiaXpnVUp2dElkdGhVLXJNbkVZLTJnMkE?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "[KHARN칸] 윌로펌프, 3년 연속 ‘품질경쟁력우수기업’ 선정 kharn.kr",
+      "publishedAt": "2026-12-06T00:23:37.000Z",
+      "rank": 2
+    },
     {
       "id": "68de7ae0a95adf11",
       "title": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증 획득 - 시사캐스트",
@@ -65,25 +83,16 @@
       "source": "Google News: ISO/IEC AI standard",
       "summary": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증 획득 시사캐스트",
       "publishedAt": "2026-12-04T22:51:43.000Z",
-      "rank": 1
-    },
-    {
-      "id": "68b9235103da8e0a",
-      "title": "The economic rationale for secure digital transformation - Zscaler",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcExfcy00RDduYThNWlhiRlhMbGQ2RUlXTzRoT3J3SVNKRmJlSkNRUjhNYmQtdlMwS2NBTjZfQjkzU3V0YVZKay1jRnYyN0k5WTR1N0NDbXNOa3pjbnQtLUx0ZzlxVlkwcFlQclNCYXJXWVFsU01yRWc0RlVRSDRDQngxdVFDdnBqZkEydlpmenJlSE5FdDZFZHNn?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "The economic rationale for secure digital transformation Zscaler",
-      "publishedAt": "2026-12-04T02:33:12.000Z",
-      "rank": 2
-    },
-    {
-      "id": "ed13588e8831e054",
-      "title": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증받아…“국내 식품업계 최초” - 식품저널 foodnews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qUnFwWVQxems0ZnppU19UbDVkdXRyZ3J1dU9lVml3S25KNjIzTVlYVml6SXhUX241TXQ1YXdWbk56VlFqY0xKUThkUm1ZWEN3WktwQTdKalZkSjZXMkxBdVdpOVhmcG0tUVVQOWRB?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증받아…“국내 식품업계 최초” 식품저널 foodnews",
-      "publishedAt": "2026-12-04T01:31:21.000Z",
       "rank": 3
+    },
+    {
+      "id": "9037f7dd990123f6",
+      "title": "xDots Recruits US and Japan Data Center and Energy Storage Operators as Quantum Eye Pilot Partners - 에이빙",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSXgwMlFFV19fQnphN0pzaWkwZmVWWDd6UUg5Q081QWFPdW9NZkdHWkNCQXNCUlBpVUxUN19ScFRDVzdpMXdXQm5rNk9HTXYzSFF0T2tOOHR1Smx6MERLTUtGNzFCelHSAWtBVV95cUxPQ0Z6MUh5RTBZSl9WZGhsVVFUb09sUHhsRm9uMjNyOTlqYWdSM0lhZ2RianR2di02c3F4V0RYMG9NTFFxOHhXYVpUU3lNZEhuMmFmU3UyckJwQmM3MllSVExBNnJWQkNOM2ZNNA?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "xDots Recruits US and Japan Data Center and Energy Storage Operators as Quantum Eye Pilot Partners 에이빙",
+      "publishedAt": "2026-12-04T13:03:54.000Z",
+      "rank": 4
     },
     {
       "id": "0d64960748edf42d",
@@ -92,7 +101,25 @@
       "source": "Google News: IT standardization",
       "summary": "영천시, ‘기상관측표준화 우수기관’ 선정 한국시사경제",
       "publishedAt": "2026-12-04T11:11:13.000Z",
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "68b9235103da8e0a",
+      "title": "The economic rationale for secure digital transformation - Zscaler",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcExfcy00RDduYThNWlhiRlhMbGQ2RUlXTzRoT3J3SVNKRmJlSkNRUjhNYmQtdlMwS2NBTjZfQjkzU3V0YVZKay1jRnYyN0k5WTR1N0NDbXNOa3pjbnQtLUx0ZzlxVlkwcFlQclNCYXJXWVFsU01yRWc0RlVRSDRDQngxdVFDdnBqZkEydlpmenJlSE5FdDZFZHNn?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "The economic rationale for secure digital transformation Zscaler",
+      "publishedAt": "2026-12-04T02:33:12.000Z",
+      "rank": 6
+    },
+    {
+      "id": "ed13588e8831e054",
+      "title": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증받아…“국내 식품업계 최초” - 식품저널 foodnews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qUnFwWVQxems0ZnppU19UbDVkdXRyZ3J1dU9lVml3S25KNjIzTVlYVml6SXhUX241TXQ1YXdWbk56VlFqY0xKUThkUm1ZWEN3WktwQTdKalZkSjZXMkxBdVdpOVhmcG0tUVVQOWRB?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "풀무원, AI 경영시스템 국제표준 ‘ISO 42001’ 인증받아…“국내 식품업계 최초” 식품저널 foodnews",
+      "publishedAt": "2026-12-04T01:31:21.000Z",
+      "rank": 7
     },
     {
       "id": "e7e3ea320646876c",
@@ -101,33 +128,6 @@
       "source": "Google News: ISO IEC AI",
       "summary": "풀무원, 국내 식품기업 첫 AI 경영시스템 ‘ISO 42001’ 인증 푸드투데이",
       "publishedAt": "2026-12-04T00:05:37.000Z",
-      "rank": 5
-    },
-    {
-      "id": "388489e1cbd1304d",
-      "title": "풀무원, 식품업계 첫 AI 경영 국제표준 ‘ISO 42001’ 획득 - 뉴스드림",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mTW5mZk1VOFQwUFk5Z20wY2p4R1BGRXc1WVRUU3FwVlZpS1podnZwa2ROQU1YZHFLdW0xaTFVbm12Ql9PdWFPU1gxU3FDNnZXUkxrQlZRSGlFVThIc0hFNTZKZ1BZMGpDazFr0gFuQVVfeXFMTnAzczN5cEtLVFBLa19EUTVoY29IbktjRFBRaWgtblBZYlpoQjl6TENZamMtcXNsRU5FbEw2Z08za2JERExXcHA0MVJ2UHB0YkdrNWJUR0ktS3hMT2lXU1FCWXpWOXpkS1lMSXE1RXc?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "풀무원, 식품업계 첫 AI 경영 국제표준 ‘ISO 42001’ 획득 뉴스드림",
-      "publishedAt": "2026-12-03T23:25:45.000Z",
-      "rank": 6
-    },
-    {
-      "id": "5388283d6c72e0c2",
-      "title": "Transformation with Microsoft and Zscaler | Videos - Zscaler",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnl0Nk1Rd2ItLXVEN2hVekRadlN2M2lYbzcyUWVUNURvZG1uMUY4WnhLdHA4U3cyLVZLQU5lTWRyUzF1STJIZDY5OV8tQVpQSmFvRFk3WW5DWnhjYlI0cm4tTEo4S0dVRE9xVjY0QUZTZUwwYmd0WTFWLURZZHZjUl81UFhpa0ltQWdNb1l6OC16Q3FZbTZNMUFYbTM3dFNlakt6TmZMQ2xmWUNfOFp2eExOZU5KNzdXcGJOb3FySGFnazAw?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "Transformation with Microsoft and Zscaler | Videos Zscaler",
-      "publishedAt": "2026-12-04T05:58:15.000Z",
-      "rank": 7
-    },
-    {
-      "id": "9d3f410b5df04e20",
-      "title": "[내일을 바꾸는 기술 ④]히트메트릭엑스, “열 데이터를 제조 품질의 새 지표로”… 칩 속 열을 깊이별로 읽는다 - 피렌체의식탁",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YdWlQU0xUZEROMkIzaDBFQllGb25WTjBJSUJRc2NxbHhxZ0tEYzJNelBfUjdmdkVrcnBJTlRXMFRWNlZzRkFHVjZNYXppUUtrMENzTHpZOHNQX3lVaFJXV3lENGFKVGRLUGfSAW5BVV95cUxOVUZIT2owVTBzX2N2Y2FsWm1YZDBPMDRuc3N6dXVyVXRRYXBDR0tPeHZOMWRpTER2Z09iRG9VWGhFU1lreVpHbG9yVmxTTzg0eVItaW0xS2hERm9heXhzRklhVl9QY29ScHBPTE9tdw?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "[내일을 바꾸는 기술 ④]히트메트릭엑스, “열 데이터를 제조 품질의 새 지표로”… 칩 속 열을 깊이별로 읽는다 피렌체의식탁",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
       "rank": 8
     }
   ],
