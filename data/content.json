@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T13:53:57.645Z",
-  "projectsCheckedAt": "2026-12-11T13:53:57.645Z",
+  "updatedAt": "2026-12-12T13:52:04.042Z",
+  "projectsCheckedAt": "2026-12-12T13:52:04.042Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,37 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-11T13:53:57.645Z",
+    "checkedAt": "2026-12-12T13:52:04.042Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "97152264d7b2b98e",
+      "title": "[[AI 컨설팅 지형] \"AI 도입 88%인데 성과는 7%뿐\"…기업들, '실행형 파트너' 찾아 나섰다] \"AI 도입은 보편적, 성과는 아직\"…파트너 선택이 성패 가른다 - AI넷",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE50Sk10eUNwQzdKNmJuUXJFVHg1blJTa3BrVkRGRlF2VWt3d1pCbS1JeFhXTHdJV1JFVFVlM2VYR0c?oc=5",
+      "source": "Google News: Trustworthy AI",
+      "summary": "[[AI 컨설팅 지형] \"AI 도입 88%인데 성과는 7%뿐\"…기업들, '실행형 파트너' 찾아 나섰다] \"AI 도입은 보편적, 성과는 아직\"…파트너 선택이 성패 가른다 AI넷",
+      "publishedAt": "2026-12-12T13:38:04.000Z",
+      "rank": 1
+    },
+    {
+      "id": "523e922d521a4832",
+      "title": "조 단위 기술수출에도…빅파마 전략 변화에 K바이오 희비 - 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrcUZwV2tCNFhNNGR2dHlKbndTX0NaWWlCVHdsZlBwaDBtWno2ZGlfMlZBM3F3TUF0aFAwZC1FcHg3X24zbXJuTWtPTmFGdkNlREtlX093?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "조 단위 기술수출에도…빅파마 전략 변화에 K바이오 희비 데일리팜",
+      "publishedAt": "2026-12-12T02:05:14.000Z",
+      "rank": 2
+    },
+    {
+      "id": "8d54b6913d488c95",
+      "title": "[데스크칼럼] DJ의 브로드밴드, 李대통령의 AI : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbm1hdENlSGRLT3A0bGVQRWo4Mmc2ektZRGhMZVh0U0xlalZ2dHlPdWJGV29VMWtiSUNyc3lwYVU5VmxyNlRlUHlqZ3JWQUdKWlNib0hHMTE0Sm1NYldaSEY0eWcwNzJ6TDhhTm9xR0VKVXdabkNlVXc3Q2lBdjZXRW5SaWFuc1VQM3lKckEwUQ?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "[데스크칼럼] DJ의 브로드밴드, 李대통령의 AI : 네이버 블로그 Naver Blog",
+      "publishedAt": "2026-12-12T00:35:06.000Z",
+      "rank": 3
+    },
     {
       "id": "30d383452c20e131",
       "title": "KERI, K-방산 R&D 협력 전략 모색 '제3회 국방기술 발전 세미나' 개최 - 전자신문",
@@ -65,16 +92,7 @@
       "source": "Google News: R&D Strategy",
       "summary": "KERI, K-방산 R&D 협력 전략 모색 '제3회 국방기술 발전 세미나' 개최 전자신문",
       "publishedAt": "2026-12-11T07:41:20.000Z",
-      "rank": 1
-    },
-    {
-      "id": "47d0f6235d8bc529",
-      "title": "﻿﻿Boryung applies U.S. ‘Cheiron’ AI platform across all business operations, strengthening two-company cooperation through equity investment - 더바이오",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INFRMUVNQVWZFNDNDVmtkaUFEOXVpeTR3aVZBLVhsWExRN2JCV2tJLWpZMDloRWloMzJSeE5kc1VFeWNndTJsRG1CUWs1WHRKSGlYSmFvWjZrdXZZM0RWX3VlQTJWR2NfSGd5etIBcEFVX3lxTE5uYThMdGNsaHROT2ZVa3czbmlWaUx4N1JXcEl0SEVvYWliVW13b24tckJVaTRXNVlBekxBbllsczNXN1NWOE1VQzBUckR3cGFSZmpJVnp1MUl5RkQyaVU3blNlMXBBSk1TWXRObjlnTzM?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "Boryung applies U.S. ‘Cheiron’ AI platform across all business operations, strengthening two-company cooperation through equity investment 더바이오",
-      "publishedAt": "2026-12-11T07:07:25.000Z",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "f41db6b57ff4f48c",
@@ -83,25 +101,16 @@
       "source": "Google News: R&D Strategy",
       "summary": "“AI와 특허전략의 결합, 기술패권 선점한다”... 지식재산처, 넥스트 IP-R&D 전략 제시 특허뉴스",
       "publishedAt": "2026-12-11T06:26:00.000Z",
-      "rank": 3
-    },
-    {
-      "id": "3c177e1b25bdcaa0",
-      "title": "KISED to Lead 10 K-Startups at Vietnam Techfest…Seeking Business Partners in Southeast Asia - 벤처스퀘어",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xbFBxelc3RlNxZmZsVDZNd1pSLTJmWHhiOTNvaHYxTnp3MmYwYUxoYXZPVURLVkN1V2U3UTZ2UHIwUVBGRFF2Vzh5eEExZWh5Zlgw?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "KISED to Lead 10 K-Startups at Vietnam Techfest…Seeking Business Partners in Southeast Asia 벤처스퀘어",
-      "publishedAt": "2026-12-10T13:13:16.000Z",
-      "rank": 4
-    },
-    {
-      "id": "f8dcbb54f64d4c24",
-      "title": "SnE Company Expands Its Vietnam-Proven AI Farming Platform to Malaysia and Japan, Establishes U.S. Entity to Prepare for Larger Markets - KIPOST",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aNjVsdmtrVkJlX2RpMXBpbHk4M1NMb1RLdmhSSUd4bHh4Y2VyWnE2QVA4RnV6Y05yNzdVMmE2UEI0WTdWeWVORXhzSXdtVExLNEt5OTdxLVZ5a3AwbHB6MXA4aTMtdTlh?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "SnE Company Expands Its Vietnam-Proven AI Farming Platform to Malaysia and Japan, Establishes U.S. Entity to Prepare for Larger Markets KIPOST",
-      "publishedAt": "2026-12-10T12:21:00.000Z",
       "rank": 5
+    },
+    {
+      "id": "c972ba94cc1e32e8",
+      "title": "딥엑스, 글로벌 AI 반도체 특허전략 인정받았다…IP-R&D 최우수상 - 테크월드",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15OXMtQjF4MnJjTFFmb2FwcE0tT2NBbWhvRDhVZEZjdHgtbVdQRHdDa0RIeWEtOU55ekVBWVQwallIMHZjNVdlampYd29rczJiT3BBdm9wclgtQ1U0X1pBaF90NWxiUnRC?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "딥엑스, 글로벌 AI 반도체 특허전략 인정받았다…IP-R&D 최우수상 테크월드",
+      "publishedAt": "2026-12-11T05:31:54.000Z",
+      "rank": 6
     },
     {
       "id": "b3f58e4fcaa50f62",
@@ -110,15 +119,6 @@
       "source": "Google News: AI Data Quality",
       "summary": "금도시스템, AI로 차부품 불량 원인 잡는다…‘VNEXA DT’ 현장 실증 돌입 영남일보",
       "publishedAt": "2026-12-10T10:27:23.000Z",
-      "rank": 6
-    },
-    {
-      "id": "072af94e44de0635",
-      "title": "‘품질 인증으로 사회서비스 질 높인다!’ 제공기관 29개소에 품질인증 부여 - 한국공공정책신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB1TTNDWnFFUjUzX1RnUUcySDF0ZUU0N1V3RUswbkY0Q0ZpYUVzRnlXZDd5aWtaV1ZXZDNhWFpKZ2tMTWc?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "‘품질 인증으로 사회서비스 질 높인다!’ 제공기관 29개소에 품질인증 부여 한국공공정책신문",
-      "publishedAt": "2026-12-10T07:01:33.000Z",
       "rank": 7
     },
     {
@@ -133,75 +133,75 @@
   ],
   "videos": [
     {
-      "id": "2cd50a3de52e26a4",
-      "title": "Europe's Autonomous Seas | Bloomberg Tech Europe",
-      "url": "https://www.youtube.com/watch?v=0yFa76MHZGo",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/0yFa76MHZGo/hqdefault.jpg",
-      "publishedAt": "2026-12-11T13:14:08.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "0e91a07c183d159b",
-      "title": "5 Cool Things You Can Build with Nano Banana 3",
-      "url": "https://www.youtube.com/watch?v=FGd_XePbvM8",
-      "channel": "Google for Developers",
-      "thumbnail": "https://i.ytimg.com/vi/FGd_XePbvM8/hqdefault.jpg",
-      "publishedAt": "2026-12-11T00:00:04.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "356aaea06d2ddf40",
-      "title": "Rivian Takes Aim at Tesla With Self-Driving Push",
-      "url": "https://www.youtube.com/watch?v=lk7MSy4QwCs",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/lk7MSy4QwCs/hqdefault.jpg",
-      "publishedAt": "2026-12-10T19:18:21.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "02c09f0a2f5cf02e",
-      "title": "Nvidia Warns of Potentially 'Material' Fines",
-      "url": "https://www.youtube.com/watch?v=K0UpWjlK1xo",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/K0UpWjlK1xo/hqdefault.jpg",
-      "publishedAt": "2026-12-10T19:18:01.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "2b38a5922cedfc8e",
-      "title": "AI Data Center Boom Faces Growing Roadblocks",
-      "url": "https://www.youtube.com/watch?v=Bl3CLIRTQXs",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/Bl3CLIRTQXs/hqdefault.jpg",
-      "publishedAt": "2026-12-10T19:16:42.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "a212e4f97cfbdbb3",
-      "title": "Nscale Pauses Anthropic Data Center Amid Cash Crunch",
-      "url": "https://www.youtube.com/watch?v=-v743m1zgeQ",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/-v743m1zgeQ/hqdefault.jpg",
-      "publishedAt": "2026-12-10T19:13:01.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "a653c2e867099999",
-      "title": "You & Dot",
-      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "id": "543a1a58200b5d4a",
+      "title": "GPT-6.3 Astra at work",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg",
-      "publishedAt": "2026-12-10T19:07:27.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg",
+      "publishedAt": "2026-12-11T22:21:53.000Z",
       "viewCount": 0
     },
     {
-      "id": "3b143b6650adcfc0",
-      "title": "Amazon is Taking Alexa Out of the House with Panos Panay | Power On with Mark Gurman",
-      "url": "https://www.youtube.com/watch?v=xJ0eabenNzI",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/xJ0eabenNzI/hqdefault.jpg",
-      "publishedAt": "2026-12-10T18:35:51.000Z",
+      "id": "c0097b2f59ad33e2",
+      "title": "How to roll back a Managed Airflow upgrade in 1 click",
+      "url": "https://www.youtube.com/watch?v=FMbe8F14YpE",
+      "channel": "Google Cloud Tech",
+      "thumbnail": "https://i.ytimg.com/vi/FMbe8F14YpE/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:28:35.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "a1f75df267aae529",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:26:27.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "f853cdd00cb1a3f8",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:07:55.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "ccd869015a845e2c",
+      "title": "Make fast multimodal decisions with the Gemini Decisions API",
+      "url": "https://www.youtube.com/watch?v=E02Hngge0zI",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/E02Hngge0zI/hqdefault.jpg",
+      "publishedAt": "2026-12-11T20:00:05.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "efccfd33859436c8",
+      "title": "One universal agent with Gemini",
+      "url": "https://www.youtube.com/watch?v=lhx5eCwq0Cc",
+      "channel": "Google Cloud Tech",
+      "thumbnail": "https://i.ytimg.com/vi/lhx5eCwq0Cc/hqdefault.jpg",
+      "publishedAt": "2026-12-11T19:45:30.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "7eb4d7537847e0fc",
+      "title": "GPT-6.3 Astra made this entire video",
+      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg",
+      "publishedAt": "2026-12-11T19:26:15.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "04b7c35469ad3e41",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg",
+      "publishedAt": "2026-12-11T19:22:27.000Z",
       "viewCount": 0
     }
   ],
