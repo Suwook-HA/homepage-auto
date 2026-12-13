@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T13:52:04.042Z",
-  "projectsCheckedAt": "2026-12-12T13:52:04.042Z",
+  "updatedAt": "2026-12-13T11:55:13.681Z",
+  "projectsCheckedAt": "2026-12-13T11:55:13.681Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,17 +54,17 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-12T13:52:04.042Z",
+    "checkedAt": "2026-12-13T11:55:13.681Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
     {
-      "id": "97152264d7b2b98e",
+      "id": "10ba3c0b65d1eccc",
       "title": "[[AI 컨설팅 지형] \"AI 도입 88%인데 성과는 7%뿐\"…기업들, '실행형 파트너' 찾아 나섰다] \"AI 도입은 보편적, 성과는 아직\"…파트너 선택이 성패 가른다 - AI넷",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE50Sk10eUNwQzdKNmJuUXJFVHg1blJTa3BrVkRGRlF2VWt3d1pCbS1JeFhXTHdJV1JFVFVlM2VYR0c?oc=5",
       "source": "Google News: Trustworthy AI",
       "summary": "[[AI 컨설팅 지형] \"AI 도입 88%인데 성과는 7%뿐\"…기업들, '실행형 파트너' 찾아 나섰다] \"AI 도입은 보편적, 성과는 아직\"…파트너 선택이 성패 가른다 AI넷",
-      "publishedAt": "2026-12-12T13:38:04.000Z",
+      "publishedAt": "2026-12-12T13:47:45.000Z",
       "rank": 1
     },
     {
@@ -95,13 +95,22 @@
       "rank": 4
     },
     {
+      "id": "47d0f6235d8bc529",
+      "title": "﻿﻿Boryung applies U.S. ‘Cheiron’ AI platform across all business operations, strengthening two-company cooperation through equity investment - 더바이오",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INFRMUVNQVWZFNDNDVmtkaUFEOXVpeTR3aVZBLVhsWExRN2JCV2tJLWpZMDloRWloMzJSeE5kc1VFeWNndTJsRG1CUWs1WHRKSGlYSmFvWjZrdXZZM0RWX3VlQTJWR2NfSGd5etIBcEFVX3lxTE5uYThMdGNsaHROT2ZVa3czbmlWaUx4N1JXcEl0SEVvYWliVW13b24tckJVaTRXNVlBekxBbllsczNXN1NWOE1VQzBUckR3cGFSZmpJVnp1MUl5RkQyaVU3blNlMXBBSk1TWXRObjlnTzM?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "Boryung applies U.S. ‘Cheiron’ AI platform across all business operations, strengthening two-company cooperation through equity investment 더바이오",
+      "publishedAt": "2026-12-11T07:07:25.000Z",
+      "rank": 5
+    },
+    {
       "id": "f41db6b57ff4f48c",
       "title": "“AI와 특허전략의 결합, 기술패권 선점한다”... 지식재산처, 넥스트 IP-R&D 전략 제시 - 특허뉴스",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLU2ZOdHFhay1HdFF3SmEzb01yOWpEWFRNdWlUQWNBQkpkbnUybzRuZk5WeXdlZXItWDN3ZEtXbnctQmlyYmFxMQ?oc=5",
       "source": "Google News: R&D Strategy",
       "summary": "“AI와 특허전략의 결합, 기술패권 선점한다”... 지식재산처, 넥스트 IP-R&D 전략 제시 특허뉴스",
       "publishedAt": "2026-12-11T06:26:00.000Z",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "c972ba94cc1e32e8",
@@ -110,24 +119,15 @@
       "source": "Google News: R&D Strategy",
       "summary": "딥엑스, 글로벌 AI 반도체 특허전략 인정받았다…IP-R&D 최우수상 테크월드",
       "publishedAt": "2026-12-11T05:31:54.000Z",
-      "rank": 6
-    },
-    {
-      "id": "b3f58e4fcaa50f62",
-      "title": "금도시스템, AI로 차부품 불량 원인 잡는다…‘VNEXA DT’ 현장 실증 돌입 - 영남일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41UGtmTThCV2xMaHZ1eGNkdXRRbWhlYWtFbVRPdW51TEk2THhkc1FKaml2TVlFYlBkREVTUFFleHZEcjNiU0tvNmRsMzV0YWp6RkJCX2d5QngzR2lVcjhNaWVsZ255MmJRaG9r?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "금도시스템, AI로 차부품 불량 원인 잡는다…‘VNEXA DT’ 현장 실증 돌입 영남일보",
-      "publishedAt": "2026-12-10T10:27:23.000Z",
       "rank": 7
     },
     {
-      "id": "7088a9ec15e53159",
-      "title": "엘박스, 국내 법률 AI 최초 정보보호·클라우드 보안 국제표준 4종 획득 - 법률신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YV3pRZTJoamtjMmZwdGFYckNCek0zMC1RLUhvNkVfczJNQ3VkS2otUUlsb0tKUDQ1S3A3YlNkY3V3dllTdWpZTVY5VmxQOXlfcGkyZjI2LXB6MEY0cGpCcjJIWl80UlhaZWgwN3J30gFyQVVfeXFMT2xrM2tyMmh6RnpjX3BfU0NoX05HbGpESHFVbEdweU8xSWM1Y2dtLXdmZDUwQXV2eWdibkQxQlhCNG1sendFMWpnZDZKakJOeHVEdkZyRnJrbFczamJHc0hPWnZOSG5mdWppUmNFWHhBTnZB?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "엘박스, 국내 법률 AI 최초 정보보호·클라우드 보안 국제표준 4종 획득 법률신문",
-      "publishedAt": "2026-12-10T05:29:54.000Z",
+      "id": "59a448c9fa29339c",
+      "title": "오젤, MEDICA 2026에서 O-Cyte 1로 AI 지원 혈액분석과 확장 가능한 검사 처리량 선보여 - 일간제주",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pOHNDWHJYV190TC1PWVJMeDNGVUdRUE1uNEJBMXlWalFBU0gtZWs1bmlEd0l2S1lLUXU2R0ZySUVjTy1iLV90ZHpuV1pUVXAtSkxBNC16SDdkM2d3UVBYWVR6RmpnWWl4M3Y3Wg?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "오젤, MEDICA 2026에서 O-Cyte 1로 AI 지원 혈액분석과 확장 가능한 검사 처리량 선보여 일간제주",
+      "publishedAt": "2026-12-11T01:25:43.000Z",
       "rank": 8
     }
   ],
