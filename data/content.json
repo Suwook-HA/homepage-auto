@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T18:34:44.539Z",
-  "projectsCheckedAt": "2026-12-15T18:34:44.539Z",
+  "updatedAt": "2026-12-16T11:09:43.094Z",
+  "projectsCheckedAt": "2026-12-16T11:09:43.094Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,18 +54,54 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-15T18:34:44.539Z",
+    "checkedAt": "2026-12-16T11:09:43.094Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
     {
-      "id": "c9f6647d0410bf63",
-      "title": "그래파이, AI 경영시스템 국제표준 ‘ISO/IEC 42001’ 인증 획득 - 바이라인네트워크",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FSGd0dDlsb1UzekhMYk1WVXRLMmRmY2ViWWxvVTJsS3MtekJaeXgwd0QzbGhhTGtqc0ZJZkZRcDYwaXdRRS1iaDNXRmZRY3hJX0xnUndzWHoydkc0N0E?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "그래파이, AI 경영시스템 국제표준 ‘ISO/IEC 42001’ 인증 획득 바이라인네트워크",
-      "publishedAt": "2026-12-15T11:20:43.000Z",
+      "id": "cebfa6b5e33083af",
+      "title": "Paid FSD Users Up 67% in a Year as Tesla Nears Global Standard - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVRZU05vY3Z4Z1I1ekVPYXlpMmh6Y1pTTEk3ZVBmZFZKQjhmOXBGM3hIQXh5TEQ0R1NnUlZjMm1UQTd6a2tQaVMwNGhOdVV4Y2lPeHM5dEhfYXFWS1piU2ptNGdYVUgyQXAtdVpJd2hROW55SEIzb1UtdUhDdV9PUWx1OXpjWEM5bGR5YW9paFpuMmpKSEJIcQ?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "Paid FSD Users Up 67% in a Year as Tesla Nears Global Standard Seoul Economic Daily",
+      "publishedAt": "2026-12-16T08:51:56.000Z",
       "rank": 1
+    },
+    {
+      "id": "a3b5e02dd828e7d1",
+      "title": "정부, R&D 실탄 '17조' 준비… ‘국가전략기술 임무중심 로드맵’ 공개 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1JmWGZ5bW1MUW0wNzdxZlp4RDhGVlBHT1RNNzFnT2U0QjkxRndlMnJ0ZzFob2ZYX2pCMVZobjN0SE9EYkZ5RkJKcHdZRkV0RTNydkYwa3J2VnN6blZFcEZQWjFhM1JGdC1TdzlydUF4VFFEYnJnbEhmNTZhdGJ2aW1LX196WHNy?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "정부, R&D 실탄 '17조' 준비… ‘국가전략기술 임무중심 로드맵’ 공개 글로벌이코노믹",
+      "publishedAt": "2026-12-16T06:40:14.000Z",
+      "rank": 2
+    },
+    {
+      "id": "a34354b41db5caa0",
+      "title": "농어촌公, 공공데이터 품질인증 '최우수' 3년 연속 획득 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IREhrRG8tazNaVEJZQlljNmd1SmZibjVhS1VGZkplSkctU2ljeG9lb3gycHRjSHBIUElscDZhTUh2V3NUR0FjTFB4anZUX2hMdk9oSTVDZ2U3aVpCQmY1UzBIb2ZZaVBsSFHSAW9BVV95cUxPYUJKTk9lbGVNNzY3TVVuNU5JUTlHeTlfSDVwRlBLRjRkLUN4OWs2azFFazJsQk5ZRWJhaWVvaUx1cjR1UTlQLWNleU9hSmE0aEZ0SmMwalpzcDZKeG9jQnphMU5xRzFvRURob1pudjg?oc=5",
+      "source": "Google News: data quality standard",
+      "summary": "농어촌公, 공공데이터 품질인증 '최우수' 3년 연속 획득 머니투데이",
+      "publishedAt": "2026-12-16T06:38:18.000Z",
+      "rank": 3
+    },
+    {
+      "id": "c28db880001d381c",
+      "title": "코바코, 공공데이터 품질인증 ‘최우수’ 등급 첫 획득 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzRGJ4Z2RzeEt5TGNkV3ctc2JmRWJfb3JvVVB1MndVdEdHVzM5eUkxN2p0YldYVWdPTkU3LXh2OUM4aEFwck5z?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "코바코, 공공데이터 품질인증 ‘최우수’ 등급 첫 획득 브레이크뉴스",
+      "publishedAt": "2026-12-16T05:19:00.000Z",
+      "rank": 4
+    },
+    {
+      "id": "e220261509a18913",
+      "title": "‘첨단기술 개발 목표에 맞춰 R&D 투자’…정부, 국가전략기술 혁신로드맵 공개 - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hd2RQMVBtR3lIYjZaLWVlOVBMRERjQVIyb2c5QWpsTVQwdEF1dURXY0x1Sy1iUkcwRG1lOXJIVjNNbEo1aDV4RlpEWWV5cU53?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "‘첨단기술 개발 목표에 맞춰 R&D 투자’…정부, 국가전략기술 혁신로드맵 공개 문화일보",
+      "publishedAt": "2026-12-16T05:17:33.000Z",
+      "rank": 5
     },
     {
       "id": "da79c8dbbc23ff5b",
@@ -74,134 +110,98 @@
       "source": "Google News: ISO/IEC AI standard",
       "summary": "국토안전원, 안전관리 AI 국제표준 'ISO/IEC 42001' 인증 파이낸셜뉴스",
       "publishedAt": "2026-12-15T06:18:29.000Z",
-      "rank": 2
-    },
-    {
-      "id": "ab569c52dc979d18",
-      "title": "GraphAI Secures Reliability for Enterprise AI Operations…Obtains ‘ISO 42001’ Certification, the International Standard for AI Management Systems - 벤처스퀘어",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Vak5QZW9UcGZUZGFoUFpiVTZmYlpXVVBlbWFuVGZxb1RuTGc5NlZRUnoxWFUtUnZzUmN0dTF4Z1otUDh4RE40Z0QtcUt2WlJMOHBR?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "GraphAI Secures Reliability for Enterprise AI Operations…Obtains ‘ISO 42001’ Certification, the International Standard for AI Management Systems 벤처스퀘어",
-      "publishedAt": "2026-12-15T01:52:53.000Z",
-      "rank": 3
-    },
-    {
-      "id": "e2a1e7e5da8af426",
-      "title": "등급판정 넘어 데이터 경쟁력까지…축평원, AI 시대 기반 다진다 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTHR5c19zclpBYW1oZnRkNWduMUV6dGc4NnVyNHdqU3VOcm13Z3VneDRCZ1FURHl3ejg1TU40RE1ZWUs1Q2pTbHZoSjlsdkYzdTBRbTlnYlNaTlpMbUw1ZjJKaWpwYlFVVS1B0gFwQVVfeXFMT0xnT3ZBVFhVQVRHMDNCQWpMVVRITThNaDJUOHoxSExDVlJJZC1ZZ0ZqbExhcFYyeGd4bDlFOU1WS0hZWVk2ZlJkUzh5S2ZROFNsSWxhVGdqV1JBbjdQSzNmTHNBMjRUQzRpeExOQUkySQ?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "등급판정 넘어 데이터 경쟁력까지…축평원, AI 시대 기반 다진다 머니투데이",
-      "publishedAt": "2026-12-15T10:59:16.000Z",
-      "rank": 4
-    },
-    {
-      "id": "7aadce50d745d685",
-      "title": "T1 wins Esports Team of the Year for fourth straight year… Six named to Stars category, including ‘Faker’ Lee Sang-hyeok - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCR1FKZlppc2Rpbnl4dHJRUDQ4SFJrRGZ1Sk4xZE5hRVhvRXZ4TVNBbTBLS193RHZlcExoay1taGhBMDA5YmpIbkw4Z1hPQjBldWkteFVfLS1GWVVqWFpTYzdR?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "T1 wins Esports Team of the Year for fourth straight year… Six named to Stars category, including ‘Faker’ Lee Sang-hyeok 스포츠경향",
-      "publishedAt": "2026-12-15T09:26:00.000Z",
-      "rank": 5
-    },
-    {
-      "id": "d640471420de4db0",
-      "title": "AI로 고기 등급판정 급속히 확산…내년 소 등급판정 100% 달성키로 - 부산일보",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yQWc2dWJMTUtzRmxKbzUtSkpCcnJFTnJMT3p2QUY0SW51VzJHMm96QVFKZ1V5cFZFNTg2TTZiWkdqU2d5ZVVxMG9ySUZkM2liTnZhWU1ENHRCMnZ1dFdlOHkzRWVCSVIwV0dIMUE2LXVZWnIw?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "AI로 고기 등급판정 급속히 확산…내년 소 등급판정 100% 달성키로 부산일보",
-      "publishedAt": "2026-12-15T09:18:29.000Z",
       "rank": 6
     },
     {
-      "id": "99a76227a7125a6e",
-      "title": "DL그룹, AI·디지털 혁신 가속…일하는 방식 변화 추진 - 헤럴드경제",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oU0tPeFhYNGVfd0lZWG5jSEEwR3Q1Q2NISHhGT0VaVkdpd2RBV2k2aFZQekhzQXZReVlZY1oyZFZQTWhFSmxTM2VpM2ZvQkZPOFYwazZjSQ?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "DL그룹, AI·디지털 혁신 가속…일하는 방식 변화 추진 헤럴드경제",
-      "publishedAt": "2026-12-15T08:07:37.000Z",
+      "id": "2b1c9231e5d4f144",
+      "title": "방미통위 \"IPTV 시청데이터 표준화…AI 미디어 기술도 개발\" - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JOVZFenlobDVQWVpvWXNkYWFLNkR0ZmpiS1JzS25vekFCU0N4VXVGc1diVmxsY3BsNW1mY2xaZDZiaXA2SnFzd2JpakIxRDBVZl8tSjZBMVRxN3VrcWFMd0QyRy0?oc=5",
+      "source": "Google News: AI standardization",
+      "summary": "방미통위 \"IPTV 시청데이터 표준화…AI 미디어 기술도 개발\" 디지털데일리",
+      "publishedAt": "2026-12-16T04:57:45.000Z",
       "rank": 7
     },
     {
-      "id": "3f212ae3a96365a1",
-      "title": "aT, 2026년 지역먹거리 지수 발표 및 공공데이터 품질인증 ‘최우수’ - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yc2ppeVh4TDVBRkhmb1BTYldVVXFPdHhNT21HZi0tQ19HeFZHZVlIQWdNZlRjTld4Zm50RENlRTB5QQ?oc=5",
-      "source": "Google News: data quality standard",
-      "summary": "aT, 2026년 지역먹거리 지수 발표 및 공공데이터 품질인증 ‘최우수’ 브레이크뉴스",
-      "publishedAt": "2026-12-15T07:09:00.000Z",
+      "id": "66c905eb7992ad87",
+      "title": "정부, 국가전략기술 55개 중점기술 로드맵 공개… R&D 투자·평가 연계 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM09ob3o5MWVuanlUWVNLNEVaQnRlaWNFMm9PcmRfRE1JQUVTVE9VM0VvaFI4QWZucUVYMFBfakRqdUIxdklZT1pFQlRQU0RXZUZvQzVnczNOc3ZuMEJSNnVXX2YzQ2E5TTcxUzJsLU1zUWlBU0NCcWhIQmNVd1ltYy02QWgyQmNTdGJseNIBoAFBVV95cUxPTHkyUHNxNWZvdXBnZGVjNnYwZlNNVzRFbjVqTFNZemdKLUdXVzl5T2VsYW9MOWlTZGlxMTJJWU9JTkM2bmdvdVAyc2ItbVBocHg2UVloWl96eVFUUE5TQUR5SmlQZ2tOVkxUQTdKdVpYb1N0Z1Mtd0JvdllubWoyUjVjUXV1TS1ZMDFoTEd5a0JBRE9mVi1felkwZUtWc0Fr?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "정부, 국가전략기술 55개 중점기술 로드맵 공개… R&D 투자·평가 연계 Chosunbiz",
+      "publishedAt": "2026-12-16T02:01:00.000Z",
       "rank": 8
     }
   ],
   "videos": [
     {
-      "id": "a6e30213b470084d",
-      "title": "Make ChatGPT sound like you",
-      "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/F0Dq9X8X9TY/hqdefault.jpg",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "id": "1b11176fb46da752",
+      "title": "The New DeepSeek AI Is A Game Changer",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "channel": "Two Minute Papers",
+      "thumbnail": "https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+      "publishedAt": "2026-12-16T10:26:22.000Z",
       "viewCount": 0
     },
     {
-      "id": "fab628edac69b488",
-      "title": "From notes to polished work with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+      "id": "a9b36a1dcf420a21",
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/K2RBo4Sety4/hqdefault.jpg",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/dh-zHx-YEYU/hqdefault.jpg",
+      "publishedAt": "2026-12-16T09:30:28.000Z",
       "viewCount": 0
     },
     {
-      "id": "02789a418c7551ae",
-      "title": "Let ChatGPT take on the work you do often",
-      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+      "id": "8e65d6ff95de6198",
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/UyZe41IiQzU/hqdefault.jpg",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/8wvDmeVVdVY/hqdefault.jpg",
+      "publishedAt": "2026-12-16T09:30:27.000Z",
       "viewCount": 0
     },
     {
-      "id": "6f976553e88688c4",
-      "title": "Connect ChatGPT to your work",
-      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+      "id": "d3bffaf3797991d0",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/liKb8Gef6F0/hqdefault.jpg",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/AcJdHN6pkE8/hqdefault.jpg",
+      "publishedAt": "2026-12-16T09:30:25.000Z",
       "viewCount": 0
     },
     {
-      "id": "a8da8fe716297150",
-      "title": "Collaborate with your team and ChatGPT",
-      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
+      "id": "8d6991b9fd13c6a8",
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/o4oo7AF8Jzc/hqdefault.jpg",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
+      "publishedAt": "2026-12-16T09:30:11.000Z",
       "viewCount": 0
     },
     {
-      "id": "d4345b1cd77ee049",
-      "title": "Get more out of ChatGPT at work",
-      "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA",
+      "id": "5650b8449997ab91",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/w0HaRg1LqlA/hqdefault.jpg",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+      "publishedAt": "2026-12-16T09:30:10.000Z",
       "viewCount": 0
     },
     {
-      "id": "7ce8a86e2b7bd1c0",
-      "title": "Estimate your tax refund with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/Vlt3h-Bj8zo/hqdefault.jpg",
-      "publishedAt": "2026-12-15T17:16:18.000Z",
+      "id": "df178f3fe5cc2e52",
+      "title": "Adapting Teamwork for AI-Assisted Software Development",
+      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
+      "channel": "DeepLearningAI",
+      "thumbnail": "https://i.ytimg.com/vi/vyxYLmHUIj0/hqdefault.jpg",
+      "publishedAt": "2026-12-16T09:00:15.000Z",
       "viewCount": 0
     },
     {
-      "id": "7978bc7b517c5125",
-      "title": "How a CodeRabbit designer used Codex to ship on day one",
-      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/FL5Gp-2FZyk/hqdefault.jpg",
-      "publishedAt": "2026-12-15T16:55:52.000Z",
+      "id": "87efe54c359c7e52",
+      "title": "PNNL drastically cuts government environmental evaluation times down to minutes using Gemini",
+      "url": "https://www.youtube.com/watch?v=PBY2WOeCboE",
+      "channel": "Google Cloud Tech",
+      "thumbnail": "https://i.ytimg.com/vi/PBY2WOeCboE/hqdefault.jpg",
+      "publishedAt": "2026-12-15T22:53:39.000Z",
       "viewCount": 0
     }
   ],
