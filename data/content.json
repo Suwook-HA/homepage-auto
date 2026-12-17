@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T11:09:43.094Z",
-  "projectsCheckedAt": "2026-12-16T11:09:43.094Z",
+  "updatedAt": "2026-12-17T04:50:43.216Z",
+  "projectsCheckedAt": "2026-12-17T04:50:43.216Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,28 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-16T11:09:43.094Z",
+    "checkedAt": "2026-12-17T04:50:43.216Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "56a37834ec7b319b",
+      "title": "CJ Chairman Lee Jay-hyun: “Three years that will decide our fate begin now···We will offer opportunities regardless of age·seniority” - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GNHVueFA2LVBSNWNDaWdoMWJzM2xXdTdjT0NJVTV3TWtDX2NYMUdnbTV2ZWVrMUlfblBWMlZ2cjlueEdGR0hJNWYwMVptM0w5eFNacC1VdjB5WnVkZ3c?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "CJ Chairman Lee Jay-hyun: “Three years that will decide our fate begin now···We will offer opportunities regardless of age·seniority” 경향신문",
+      "publishedAt": "2026-12-17T02:14:00.000Z",
+      "rank": 1
+    },
+    {
+      "id": "17ac93ad0e9b22a6",
+      "title": "Konan Technology Shifts to Co-CEO Structure Under Kim, Yang - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORVA1RDM0Q2ExNkVpLW8tWHlIb2dEZE5RcVBmZUZsWVJzNTR3QTJDVXZVOUJuNWVnbVZNQ1c0Tkc5NlZYdVFrSy1SRXBVQjRDcmhyMlptbHpKSk5HcEkxeDl0OUY5MDFubWcxTWRVRVpGanZVNmxKazI4czgwajVHbmpfeGw0ZzdzdkJSU0RtazRvR202QTdCVVA2X3BJNGdnaWQ0?oc=5",
+      "source": "Google News: Trustworthy AI",
+      "summary": "Konan Technology Shifts to Co-CEO Structure Under Kim, Yang Seoul Economic Daily",
+      "publishedAt": "2026-12-17T00:20:07.000Z",
+      "rank": 2
+    },
     {
       "id": "cebfa6b5e33083af",
       "title": "Paid FSD Users Up 67% in a Year as Tesla Nears Global Standard - Seoul Economic Daily",
@@ -65,7 +83,43 @@
       "source": "Google News: International Standardization",
       "summary": "Paid FSD Users Up 67% in a Year as Tesla Nears Global Standard Seoul Economic Daily",
       "publishedAt": "2026-12-16T08:51:56.000Z",
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "id": "7c96893d5f97c4a3",
+      "title": "정부 ‘국가전략기술 혁신로드맵’ 공개… 내년 R&D에 13.7억 투입 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TbzNfTDNPTzM0bTlNcVEyZHcxT3lSYzMwa0l4VVlVU3Z0ZWdvZXp4OHNtNjBDQ3kyYi1ZWERCMFBaQ09zdDB2MDhXQjB3MnpwaEczYTZ4Rm51TVBHcnlpTHRiaVFoSUlCWmc?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "정부 ‘국가전략기술 혁신로드맵’ 공개… 내년 R&D에 13.7억 투입 천지일보",
+      "publishedAt": "2026-12-16T13:41:06.000Z",
+      "rank": 4
+    },
+    {
+      "id": "f5049b77d9ec747d",
+      "title": "MAXHUB Named Among Forbes China's Top 30 Flagship Brands for Third Consecutive Year - KIPOST",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGWTY0RHpnR2Q3Z1VlYXdRajBnM1NEcENGOVQtOGFJYUJXMDkyOEtJcFRwTDdFTXRDOWF5eHlzR2tTWUQtV2d2aUVuYzBsbzU4bDBUcUJ4MzVPczlWYkg5dENCTEFTTTZy0gFsQVVfeXFMTmF5cjJsamFjNGhIQzItVmVYZnhodXZVRkoyX2wtNnVKd2VXbjd2MWR1Q1BfelJZcXREREdkNlh5RWZyd1ljZHlRVzZLRzQ2LWpkMVNyaTVpeDJ5T3BUaU9TZ2I0WUtLZFJrLVVM?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "MAXHUB Named Among Forbes China's Top 30 Flagship Brands for Third Consecutive Year KIPOST",
+      "publishedAt": "2026-12-16T12:55:00.000Z",
+      "rank": 5
+    },
+    {
+      "id": "dee886811952a9c9",
+      "title": "한국가스기술공사, AI 기반 정비 데이터 표준화…가스설비 안전관리 고도화 - 에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6OEZMdjNkM3RPeXdVU3l4aVVxOGl6ZExiYWVrY3BqYmhPTXVxYlF5dFNJYk4xMnluY0pVZWlhYTdzeFNCblhEVmxicHVkeU8xY05DMFFfZVZzQ2p3aGMtUWdoVWRKekZJSDkyNC1BNW1pZw?oc=5",
+      "source": "Google News: AI standardization",
+      "summary": "한국가스기술공사, AI 기반 정비 데이터 표준화…가스설비 안전관리 고도화 에너지데일리",
+      "publishedAt": "2026-12-16T12:05:21.000Z",
+      "rank": 6
+    },
+    {
+      "id": "c87fe0f772fe4925",
+      "title": "“대구형 R&D 전주기 생태계 해법 찾았다”…산·학·연·관 '실효성 강화' 한목소리 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kWW95WlRGTnUydWhlQXhCV2NWUzlDd0xIRFVhdXFDb3ZOSC1CMFFwcFJBMVo2WDA5Y3ZFQVlLYkF4V2RIVmtvcVo5RzdMUQ?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "“대구형 R&D 전주기 생태계 해법 찾았다”…산·학·연·관 '실효성 강화' 한목소리 전자신문",
+      "publishedAt": "2026-12-16T11:01:20.000Z",
+      "rank": 7
     },
     {
       "id": "a3b5e02dd828e7d1",
@@ -74,134 +128,80 @@
       "source": "Google News: R&D Strategy",
       "summary": "정부, R&D 실탄 '17조' 준비… ‘국가전략기술 임무중심 로드맵’ 공개 글로벌이코노믹",
       "publishedAt": "2026-12-16T06:40:14.000Z",
-      "rank": 2
-    },
-    {
-      "id": "a34354b41db5caa0",
-      "title": "농어촌公, 공공데이터 품질인증 '최우수' 3년 연속 획득 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IREhrRG8tazNaVEJZQlljNmd1SmZibjVhS1VGZkplSkctU2ljeG9lb3gycHRjSHBIUElscDZhTUh2V3NUR0FjTFB4anZUX2hMdk9oSTVDZ2U3aVpCQmY1UzBIb2ZZaVBsSFHSAW9BVV95cUxPYUJKTk9lbGVNNzY3TVVuNU5JUTlHeTlfSDVwRlBLRjRkLUN4OWs2azFFazJsQk5ZRWJhaWVvaUx1cjR1UTlQLWNleU9hSmE0aEZ0SmMwalpzcDZKeG9jQnphMU5xRzFvRURob1pudjg?oc=5",
-      "source": "Google News: data quality standard",
-      "summary": "농어촌公, 공공데이터 품질인증 '최우수' 3년 연속 획득 머니투데이",
-      "publishedAt": "2026-12-16T06:38:18.000Z",
-      "rank": 3
-    },
-    {
-      "id": "c28db880001d381c",
-      "title": "코바코, 공공데이터 품질인증 ‘최우수’ 등급 첫 획득 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzRGJ4Z2RzeEt5TGNkV3ctc2JmRWJfb3JvVVB1MndVdEdHVzM5eUkxN2p0YldYVWdPTkU3LXh2OUM4aEFwck5z?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "코바코, 공공데이터 품질인증 ‘최우수’ 등급 첫 획득 브레이크뉴스",
-      "publishedAt": "2026-12-16T05:19:00.000Z",
-      "rank": 4
-    },
-    {
-      "id": "e220261509a18913",
-      "title": "‘첨단기술 개발 목표에 맞춰 R&D 투자’…정부, 국가전략기술 혁신로드맵 공개 - 문화일보",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hd2RQMVBtR3lIYjZaLWVlOVBMRERjQVIyb2c5QWpsTVQwdEF1dURXY0x1Sy1iUkcwRG1lOXJIVjNNbEo1aDV4RlpEWWV5cU53?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "‘첨단기술 개발 목표에 맞춰 R&D 투자’…정부, 국가전략기술 혁신로드맵 공개 문화일보",
-      "publishedAt": "2026-12-16T05:17:33.000Z",
-      "rank": 5
-    },
-    {
-      "id": "da79c8dbbc23ff5b",
-      "title": "국토안전원, 안전관리 AI 국제표준 'ISO/IEC 42001' 인증 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LUlpTRmxDOWpwOFF2VmNpM0x1VTJ3QnFfNGhGVEpaZzVlRkp4a19lcWVWQW85R2JSTUluSVlnaUNNRF9wMnVPMWJzT0R5TFBsYTNsSU5rTFIwdw?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "국토안전원, 안전관리 AI 국제표준 'ISO/IEC 42001' 인증 파이낸셜뉴스",
-      "publishedAt": "2026-12-15T06:18:29.000Z",
-      "rank": 6
-    },
-    {
-      "id": "2b1c9231e5d4f144",
-      "title": "방미통위 \"IPTV 시청데이터 표준화…AI 미디어 기술도 개발\" - 디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JOVZFenlobDVQWVpvWXNkYWFLNkR0ZmpiS1JzS25vekFCU0N4VXVGc1diVmxsY3BsNW1mY2xaZDZiaXA2SnFzd2JpakIxRDBVZl8tSjZBMVRxN3VrcWFMd0QyRy0?oc=5",
-      "source": "Google News: AI standardization",
-      "summary": "방미통위 \"IPTV 시청데이터 표준화…AI 미디어 기술도 개발\" 디지털데일리",
-      "publishedAt": "2026-12-16T04:57:45.000Z",
-      "rank": 7
-    },
-    {
-      "id": "66c905eb7992ad87",
-      "title": "정부, 국가전략기술 55개 중점기술 로드맵 공개… R&D 투자·평가 연계 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM09ob3o5MWVuanlUWVNLNEVaQnRlaWNFMm9PcmRfRE1JQUVTVE9VM0VvaFI4QWZucUVYMFBfakRqdUIxdklZT1pFQlRQU0RXZUZvQzVnczNOc3ZuMEJSNnVXX2YzQ2E5TTcxUzJsLU1zUWlBU0NCcWhIQmNVd1ltYy02QWgyQmNTdGJseNIBoAFBVV95cUxPTHkyUHNxNWZvdXBnZGVjNnYwZlNNVzRFbjVqTFNZemdKLUdXVzl5T2VsYW9MOWlTZGlxMTJJWU9JTkM2bmdvdVAyc2ItbVBocHg2UVloWl96eVFUUE5TQUR5SmlQZ2tOVkxUQTdKdVpYb1N0Z1Mtd0JvdllubWoyUjVjUXV1TS1ZMDFoTEd5a0JBRE9mVi1felkwZUtWc0Fr?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "정부, 국가전략기술 55개 중점기술 로드맵 공개… R&D 투자·평가 연계 Chosunbiz",
-      "publishedAt": "2026-12-16T02:01:00.000Z",
       "rank": 8
     }
   ],
   "videos": [
     {
-      "id": "1b11176fb46da752",
-      "title": "The New DeepSeek AI Is A Game Changer",
-      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-      "channel": "Two Minute Papers",
-      "thumbnail": "https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
-      "publishedAt": "2026-12-16T10:26:22.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "a9b36a1dcf420a21",
-      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
-      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/dh-zHx-YEYU/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:30:28.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "8e65d6ff95de6198",
-      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
-      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/8wvDmeVVdVY/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:30:27.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "d3bffaf3797991d0",
-      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
-      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/AcJdHN6pkE8/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:30:25.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "8d6991b9fd13c6a8",
-      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:30:11.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "5650b8449997ab91",
-      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:30:10.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "df178f3fe5cc2e52",
-      "title": "Adapting Teamwork for AI-Assisted Software Development",
-      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
-      "channel": "DeepLearningAI",
-      "thumbnail": "https://i.ytimg.com/vi/vyxYLmHUIj0/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:00:15.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "87efe54c359c7e52",
-      "title": "PNNL drastically cuts government environmental evaluation times down to minutes using Gemini",
-      "url": "https://www.youtube.com/watch?v=PBY2WOeCboE",
+      "id": "bc84adcdf5bba375",
+      "title": "Inside the AI agents speeding up specialty insurance at Hiscox — and the A2A protocol behind them",
+      "url": "https://www.youtube.com/watch?v=CkHcZ-rwULw",
       "channel": "Google Cloud Tech",
-      "thumbnail": "https://i.ytimg.com/vi/PBY2WOeCboE/hqdefault.jpg",
-      "publishedAt": "2026-12-15T22:53:39.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/CkHcZ-rwULw/hqdefault.jpg",
+      "publishedAt": "2026-12-16T22:58:20.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "a44a5abe229f9174",
+      "title": "Introducing Gemini Live Duplex 1",
+      "url": "https://www.youtube.com/watch?v=fUG4HaMqnek",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/fUG4HaMqnek/hqdefault.jpg",
+      "publishedAt": "2026-12-16T20:02:35.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "fdcf74441c32a6e1",
+      "title": "Nvidia Halves From Record High as Huang Scrutiny Grows",
+      "url": "https://www.youtube.com/watch?v=Y4YylRvKLwg",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/Y4YylRvKLwg/hqdefault.jpg",
+      "publishedAt": "2026-12-16T19:28:15.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "f4fa04d488cda969",
+      "title": "Ex-Lux Partner Deena Shakir Launches $100M AI Fund",
+      "url": "https://www.youtube.com/watch?v=c7pmEdhMLG0",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/c7pmEdhMLG0/hqdefault.jpg",
+      "publishedAt": "2026-12-16T19:19:58.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "4ca7ac26d325fcb6",
+      "title": "Erebor Bank Teams Up With Taiwan to Counter Chinese Investment",
+      "url": "https://www.youtube.com/watch?v=lmf0yvyrOvI",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/lmf0yvyrOvI/hqdefault.jpg",
+      "publishedAt": "2026-12-16T19:15:36.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "b5a48f4f8527b800",
+      "title": "Ramp CEO Eyes IPO as Valuation Hits $78 Billion",
+      "url": "https://www.youtube.com/watch?v=7XRqH41U9Wc",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/7XRqH41U9Wc/hqdefault.jpg",
+      "publishedAt": "2026-12-16T19:14:04.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "cb52ffa300e79737",
+      "title": "Janus Henderson Sees Strong AI Demand Despite Tech Rout",
+      "url": "https://www.youtube.com/watch?v=JL5fZ63YjeQ",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/JL5fZ63YjeQ/hqdefault.jpg",
+      "publishedAt": "2026-12-16T19:13:09.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "f3c2458e3edefd3d",
+      "title": "Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China",
+      "url": "https://www.youtube.com/watch?v=tXiQEQTzv8Y",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/tXiQEQTzv8Y/hqdefault.jpg",
+      "publishedAt": "2026-12-16T17:06:07.000Z",
       "viewCount": 0
     }
   ],
