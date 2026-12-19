@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T04:09:15.200Z",
-  "projectsCheckedAt": "2026-12-18T04:09:15.200Z",
+  "updatedAt": "2026-12-19T04:03:34.509Z",
+  "projectsCheckedAt": "2026-12-19T04:03:34.509Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,154 +54,154 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-18T04:09:15.200Z",
+    "checkedAt": "2026-12-19T04:03:34.509Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
     {
-      "id": "028dabe14fce509b",
-      "title": "ISO/IEC JTC SC 42, 의료 AI 신뢰성 평가 표준화 주도 - 라포르시안",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDVGo5clUxa2NTN1ljODVCY0xqTWZnY2s0aVdUcUF0U19rQzRCQ0Y4dGFaZ1FqbFVaa016OFdkdG1PU2dvcTIwMTFvVXpPeWRMZFIwZjhadzVGbmlwZkZsWUR6Tml6YWZmTmpUZFdB?oc=5",
+      "id": "9a8eabe0b4affe0b",
+      "title": "한수원, 인공지능(AI) 경영시스템 국제표준 ISO/IEC 42001 인증 획득 - 한국전력신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hOEhZVF9yajRsek1zNy1BbEtVbTFwUGt5d0ZVV1doa0RvcWljRVllSjRkRUpUQkUxTjU0VGc4SVdic2tUejJIOFlVcUhWcEZMWnNNZzBVbnhtZWdWSTZ1akUzM3h2dUdlOXc?oc=5",
       "source": "Google News: ISO/IEC AI standard",
-      "summary": "ISO/IEC JTC SC 42, 의료 AI 신뢰성 평가 표준화 주도 라포르시안",
-      "publishedAt": "2026-12-17T07:56:25.000Z",
+      "summary": "한수원, 인공지능(AI) 경영시스템 국제표준 ISO/IEC 42001 인증 획득 한국전력신문",
+      "publishedAt": "2026-12-18T11:15:52.000Z",
       "rank": 1
     },
     {
-      "id": "821438fdddb1b4af",
-      "title": "'국가 데이터 인프라 고도화' 위세아이텍, 과기정통부 장관 표창 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tSE8wNDRIUzZGajNYOWFiV1VnVnlVWWxIeWptWF9sZFJNSU9nWmZKNEo2d003RnFNMjNrSlk3NGVFalVSNkJOSnY1LWNZbFMyRnNXWDdJWGRraDJjaERielNWdFc5dUdlVFdvOQ?oc=5",
-      "source": "Google News: data quality standard",
-      "summary": "'국가 데이터 인프라 고도화' 위세아이텍, 과기정통부 장관 표창 머니투데이",
-      "publishedAt": "2026-12-18T02:11:08.000Z",
+      "id": "03eff33ebbb766b6",
+      "title": "GPA 서울 총회 계기, 20개 감독기구 간 AI 혁신 위한 프라이버시 공동 선언문 채택 - 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXQ05TdTRUM1JhOFdSckRCNUxSeEJleklyeVUwR1Vka1ZCeUJseEpNOVF2WXBEM1N6b1Jxc00ycnlpVm5pNlFHdFlIVWVLMWJkYlZGcE1NVUlMTnBqUVRiYnJ3aXpMY0lFVFhNRy1jRUpXV0Q5d3pXMlNVbw?oc=5",
+      "source": "Google News: trustworthy AI governance",
+      "summary": "GPA 서울 총회 계기, 20개 감독기구 간 AI 혁신 위한 프라이버시 공동 선언문 채택 서울Pn",
+      "publishedAt": "2026-12-18T09:07:41.000Z",
       "rank": 2
     },
     {
-      "id": "abe751ca50282be5",
-      "title": "HDC랩스, 아시아나CC 36홀에 AI 코스관리 솔루션 ‘GDX’ 공급 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZenQtaXVZZW1EN2RDZXJZNTduNkpOTjhWM2dFWnpYSzJWZE5zNlRuS0oxbHBJRk1jOFR4TzlSbUxBeDV0WjJxS0ZJZUF4b2kxbXJVYlQxeGdDeDNnN0d1LUcxZnE?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "HDC랩스, 아시아나CC 36홀에 AI 코스관리 솔루션 ‘GDX’ 공급 서울경제TV",
-      "publishedAt": "2026-12-18T00:50:54.000Z",
+      "id": "3ca9b3ad549d4aa0",
+      "title": "한수원 ‘하이누리’, AI 경영시스템 국제표준 획득...원전 안전성 확보가 진짜 시험대 - 산경e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94akU5ZWI0ZjlVd25KcFczT09KZUQ1YnVLaEt5SUlPMWpsUzhuNllmZnVJV2tGOEVCUnRabWhwNFUwQTNZM2EyVTMtaVBOMUFuZE51VWlkTTZXcGppTWRwZUtxZHdzbXc?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "한수원 ‘하이누리’, AI 경영시스템 국제표준 획득...원전 안전성 확보가 진짜 시험대 산경e뉴스",
+      "publishedAt": "2026-12-18T08:44:25.000Z",
       "rank": 3
     },
     {
-      "id": "a0a3d0737642780c",
-      "title": "HDC랩스, 금호리조트 아시아나CC 36홀에 ‘GDX’ 구축 - 국토일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xRmUtbTZqN0xuNzJaWFI1RjI5VFlROVUydGxkRnJXcVBfR2lKb1huSXg4ckR0cjIwSUw4cTdXaXVrWUJBVUJTQnk4bWQ2S1FoNGVzUkR4alFlVGlBS1NOVlRXUFY?oc=5",
+      "id": "8046f677926895e4",
+      "title": "한국사학진흥재단-생산성본부, 사립대학 인공지능·ESG 확산에 협력 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tTm9RWHBqVktKX1ZIQ1RXZ3g4Z3Z2WGFLTU5iMzlzUkE0dDJ5LWQ1bnlQN1N5V1BPRWRCN2NDMEYydw?oc=5",
       "source": "Google News: Digital Transformation",
-      "summary": "HDC랩스, 금호리조트 아시아나CC 36홀에 ‘GDX’ 구축 국토일보",
-      "publishedAt": "2026-12-18T00:41:00.000Z",
+      "summary": "한국사학진흥재단-생산성본부, 사립대학 인공지능·ESG 확산에 협력 브레이크뉴스",
+      "publishedAt": "2026-12-18T06:52:06.000Z",
       "rank": 4
     },
     {
-      "id": "1d6becb9c5657e10",
-      "title": "HDC랩스, 아시아나CC에 AI 코스관리 솔루션 ‘GDX’ 공급… 외부 수주 확대 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGhzNTJDMVZaY1lSNUgwU2NETUtyUzB5QlRtaC02SXZpc3oxRXpOQTBBTG9ZWFNRVFZha0h6ZDItSzF0QloyUnhsaFd5Xzl3OWN2WmVWVng2UE9QSm9Wd29uZ01GMko5bVJDMnQzM1hPYkViUnFhOEF0Vy1fbmsxdA?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "HDC랩스, 아시아나CC에 AI 코스관리 솔루션 ‘GDX’ 공급… 외부 수주 확대 이데일리",
-      "publishedAt": "2026-12-18T00:35:15.000Z",
+      "id": "1dd056a00377d981",
+      "title": "'AI 비서'에 결제 맡기려면…산학계 \"공통 통신규격 마련 시급\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CUlZxMEhxd09tSUlwOVdvVEpWdVkwX1JEakJnMDN2bWlFb3ptYU9aQ0otMGdScjh4d3lfbFpqbUR5SlRSSlg3RkVkZ0NFdlJyVHRkS01zOXBnemdqQ1RNUtIBYEFVX3lxTE5CUlZxMEhxd09tSUlwOVdvVEpWdVkwX1JEakJnMDN2bWlFb3ptYU9aQ0otMGdScjh4d3lfbFpqbUR5SlRSSlg3RkVkZ0NFdlJyVHRkS01zOXBnemdqQ1RNUg?oc=5",
+      "source": "Google News: AI standardization",
+      "summary": "'AI 비서'에 결제 맡기려면…산학계 \"공통 통신규격 마련 시급\" 연합뉴스",
+      "publishedAt": "2026-12-18T06:51:14.000Z",
       "rank": 5
     },
     {
-      "id": "6c67f56801c40b4f",
-      "title": "제주 첫 AI 데이터센터 문 열었다…\"2032년까지 40㎿급 구축\" - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xYnFRa2lIMzlpVWppVmQ2amsxSTZUNDFKZ1Z0Yno4MURFZXJQZ0VhVjNUbldEZE05ZWtCZHJLMTZsdjVUcklVdXdIMTNCcW1f?oc=5",
-      "source": "Google News: AI Data Quality",
-      "summary": "제주 첫 AI 데이터센터 문 열었다…\"2032년까지 40㎿급 구축\" 뉴스1",
-      "publishedAt": "2026-12-17T22:44:06.000Z",
+      "id": "a83909f848c52508",
+      "title": "서강대, 한국표준협회와 ‘AI 표준화 전문인재’ 키운다 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54U09yajBpZlR2WUdQd0hGOTdWWmxEcHpOeVZJQ2hEc2EyRnVhdzBrYXo1eUlfek1yQnNUaUozTzZZX3JGVG84T0stSmdKeEo4TkxNdEhB?oc=5",
+      "source": "Google News: AI standardization",
+      "summary": "서강대, 한국표준협회와 ‘AI 표준화 전문인재’ 키운다 중앙일보",
+      "publishedAt": "2026-12-18T06:45:00.000Z",
       "rank": 6
     },
     {
-      "id": "ded13708d052beb9",
-      "title": "KakaoBank Secures Regulatory Approval for KRW 24.1 Billion Mastern Capital Acquisition, Eyes Auto Financing Expansion - 알파경제",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jVlhoakc4NnlNRFFIcVJhTEJacFpMNzRHQ0dpRTR2Y1VuOU03clNZd0hwX0Fjc3ZnTGlULTU5S3lHSkJfQ0pQSVc2S2NsdmZud0UtTllmV29mdkhHS0FZMjl2MDBiVEFaNC1Ka3JB?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "KakaoBank Secures Regulatory Approval for KRW 24.1 Billion Mastern Capital Acquisition, Eyes Auto Financing Expansion 알파경제",
-      "publishedAt": "2026-12-17T21:00:00.000Z",
+      "id": "96afcb86410810e1",
+      "title": "한수원, 자체 구축한 ‘하이누리’…AI 경영시스템 국제표준 인증 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSUhTb3ppNFZic0VYUHBXQmFEWW9saHFvQ01MazhGSWpTVlQwclRPbDJ0SzZnVTBON1dfeXF5X2RSVXZkYkJEWm1IeEpNSml0MVNDWllDY2ltUGdnTnFHNHRxRmFGVXlueVgwaFFn?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "한수원, 자체 구축한 ‘하이누리’…AI 경영시스템 국제표준 인증 아시아투데이",
+      "publishedAt": "2026-12-18T04:25:04.000Z",
       "rank": 7
     },
     {
-      "id": "91ed045eda1bef5e",
-      "title": "대한민국, 국제 표준의 중심에 서다! - 서울Pn",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdTh5SVpQdG11VG85U0VFX0dUWDc5SU5aRGc2TndEcFhOLTRHNmpRRXFpR0NrNXhIS1g5cUVRU0l5US1zMndUemRuYlhvWEJULUFyYWlJd09YWmhzY3lsemhseFpYUXlmLWx2dUkzVExzRnR2YUI2Z2tqblhJeThuWFdZSQ?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "대한민국, 국제 표준의 중심에 서다! 서울Pn",
-      "publishedAt": "2026-12-17T17:15:59.000Z",
+      "id": "a503fb7da69ef87c",
+      "title": "Zenith Live 2020: Beyond the Limits of Legacy Thinking - Zscaler",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3pZMlNGX3JhNFNMV0tDcm1LTndOZndOUmVycTk5ajJiSGlBeUdBTTBKZ3dtVngtRXMyVUszaDctcDUtdjBjejQtX0hCeVhyLVZDRk9MZVBMRVRyS2FDQ09PeS1TVlRzWFhrU2hJMnFVcEdyX29OdXU0SU11MGdTNXdScjZQemF4Q21sTFg5b0Zqb09ScWRV?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "Zenith Live 2020: Beyond the Limits of Legacy Thinking Zscaler",
+      "publishedAt": "2026-12-18T03:28:44.000Z",
       "rank": 8
     }
   ],
   "videos": [
     {
-      "id": "2db8ed962ff762bb",
-      "title": "Access your dot on Apple Watch",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+      "id": "62a2f06148a9d673",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
       "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
-      "publishedAt": "2026-12-18T02:54:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+      "publishedAt": "2026-12-18T23:37:19.000Z",
       "viewCount": 0
     },
     {
-      "id": "af671f48fcee3b1e",
-      "title": "What’s new for ChatGPT plugin developers",
-      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
-      "publishedAt": "2026-12-18T01:18:17.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "ba147c6e6f6d185c",
-      "title": "Keep the day moving | with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
-      "publishedAt": "2026-12-17T22:32:30.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "799b93ac0f17c153",
-      "title": "Make a thought a thing | with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
-      "publishedAt": "2026-12-17T22:32:30.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "c19f15f7055af69a",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
-      "publishedAt": "2026-12-17T22:32:30.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "b807620dd2238130",
-      "title": "Calling your dot from Apple CarPlay",
-      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
-      "publishedAt": "2026-12-17T20:13:07.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "4805edace3194a32",
-      "title": "Real AI results from Nokia, Reddit, Wayfair, and more | 2026 customer innovation highlights",
-      "url": "https://www.youtube.com/watch?v=nD9qzAwePIU",
+      "id": "1b04c217d94ef122",
+      "title": "New Way Now: Square Enix, Google Cloud & Gemini create a future where humans and AI play together",
+      "url": "https://www.youtube.com/watch?v=jxDV0neS_SY",
       "channel": "Google Cloud Tech",
-      "thumbnail": "https://i.ytimg.com/vi/nD9qzAwePIU/hqdefault.jpg",
-      "publishedAt": "2026-12-17T20:03:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/jxDV0neS_SY/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:47:03.000Z",
       "viewCount": 0
     },
     {
-      "id": "d6d2e2b232417527",
-      "title": "How to make better 3D apps with Gemini and Nano Banana",
-      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
-      "channel": "Google for Developers",
-      "thumbnail": "https://i.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
-      "publishedAt": "2026-12-17T20:00:13.000Z",
+      "id": "5e241779f05ee507",
+      "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
+      "url": "https://www.youtube.com/watch?v=Q9ZrwdmCa8Q",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/Q9ZrwdmCa8Q/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:35:26.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "03b540e320f58cc8",
+      "title": "Tech Pay Overtakes Finance for Stanford MBA Graduates",
+      "url": "https://www.youtube.com/watch?v=qsV81Z5_3do",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/qsV81Z5_3do/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:24:32.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "d14536335878c22f",
+      "title": "China’s AI Advances Put US Chip Controls to the Test",
+      "url": "https://www.youtube.com/watch?v=yshs8InhiRU",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/yshs8InhiRU/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:13:42.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "87c7afdd5081e7a1",
+      "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+      "url": "https://www.youtube.com/watch?v=_XFQiBUISpc",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/_XFQiBUISpc/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:10:53.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "0cc027f20544d319",
+      "title": "Morningstar: AI Trade Faces Monetization Test in 2027",
+      "url": "https://www.youtube.com/watch?v=p4m3FUATdTQ",
+      "channel": "Bloomberg Technology",
+      "thumbnail": "https://i.ytimg.com/vi/p4m3FUATdTQ/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:05:20.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "982cc9aa27ea8faa",
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:00:27.000Z",
       "viewCount": 0
     }
   ],
