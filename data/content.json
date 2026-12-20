@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T04:03:34.509Z",
-  "projectsCheckedAt": "2026-12-19T04:03:34.509Z",
+  "updatedAt": "2026-12-20T03:51:50.824Z",
+  "projectsCheckedAt": "2026-12-20T03:51:50.824Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,7 +54,7 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-19T04:03:34.509Z",
+    "checkedAt": "2026-12-20T03:51:50.824Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
@@ -68,13 +68,22 @@
       "rank": 1
     },
     {
+      "id": "5aef0aaf4a8cb27b",
+      "title": "Schneider Electric Customer Story | Videos - Zscaler",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFg1VG5kMWhwUGtyMWs5Z0RKZUU3OG93VzZ5LTdCOWkxNzI1RE9GaEwxNmU1RjlfaXF2enJSWlNwcUtBV3ZPWVFON3N1MEh1NUNFby1IWl9iS210TVRNR0VZODllNjhVMnAtSjV1LXRjNlU1SFlmY1A3NV9pbVVrTzNMZw?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "Schneider Electric Customer Story | Videos Zscaler",
+      "publishedAt": "2026-12-18T15:05:34.000Z",
+      "rank": 2
+    },
+    {
       "id": "03eff33ebbb766b6",
       "title": "GPA 서울 총회 계기, 20개 감독기구 간 AI 혁신 위한 프라이버시 공동 선언문 채택 - 서울Pn",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXQ05TdTRUM1JhOFdSckRCNUxSeEJleklyeVUwR1Vka1ZCeUJseEpNOVF2WXBEM1N6b1Jxc00ycnlpVm5pNlFHdFlIVWVLMWJkYlZGcE1NVUlMTnBqUVRiYnJ3aXpMY0lFVFhNRy1jRUpXV0Q5d3pXMlNVbw?oc=5",
       "source": "Google News: trustworthy AI governance",
       "summary": "GPA 서울 총회 계기, 20개 감독기구 간 AI 혁신 위한 프라이버시 공동 선언문 채택 서울Pn",
       "publishedAt": "2026-12-18T09:07:41.000Z",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "3ca9b3ad549d4aa0",
@@ -83,15 +92,6 @@
       "source": "Google News: ISO/IEC AI standard",
       "summary": "한수원 ‘하이누리’, AI 경영시스템 국제표준 획득...원전 안전성 확보가 진짜 시험대 산경e뉴스",
       "publishedAt": "2026-12-18T08:44:25.000Z",
-      "rank": 3
-    },
-    {
-      "id": "8046f677926895e4",
-      "title": "한국사학진흥재단-생산성본부, 사립대학 인공지능·ESG 확산에 협력 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tTm9RWHBqVktKX1ZIQ1RXZ3g4Z3Z2WGFLTU5iMzlzUkE0dDJ5LWQ1bnlQN1N5V1BPRWRCN2NDMEYydw?oc=5",
-      "source": "Google News: Digital Transformation",
-      "summary": "한국사학진흥재단-생산성본부, 사립대학 인공지능·ESG 확산에 협력 브레이크뉴스",
-      "publishedAt": "2026-12-18T06:52:06.000Z",
       "rank": 4
     },
     {
@@ -104,34 +104,43 @@
       "rank": 5
     },
     {
-      "id": "a83909f848c52508",
-      "title": "서강대, 한국표준협회와 ‘AI 표준화 전문인재’ 키운다 - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54U09yajBpZlR2WUdQd0hGOTdWWmxEcHpOeVZJQ2hEc2EyRnVhdzBrYXo1eUlfek1yQnNUaUozTzZZX3JGVG84T0stSmdKeEo4TkxNdEhB?oc=5",
-      "source": "Google News: AI standardization",
-      "summary": "서강대, 한국표준협회와 ‘AI 표준화 전문인재’ 키운다 중앙일보",
-      "publishedAt": "2026-12-18T06:45:00.000Z",
-      "rank": 6
-    },
-    {
-      "id": "96afcb86410810e1",
-      "title": "한수원, 자체 구축한 ‘하이누리’…AI 경영시스템 국제표준 인증 - 아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSUhTb3ppNFZic0VYUHBXQmFEWW9saHFvQ01MazhGSWpTVlQwclRPbDJ0SzZnVTBON1dfeXF5X2RSVXZkYkJEWm1IeEpNSml0MVNDWllDY2ltUGdnTnFHNHRxRmFGVXlueVgwaFFn?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "한수원, 자체 구축한 ‘하이누리’…AI 경영시스템 국제표준 인증 아시아투데이",
-      "publishedAt": "2026-12-18T04:25:04.000Z",
-      "rank": 7
-    },
-    {
       "id": "a503fb7da69ef87c",
       "title": "Zenith Live 2020: Beyond the Limits of Legacy Thinking - Zscaler",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3pZMlNGX3JhNFNMV0tDcm1LTndOZndOUmVycTk5ajJiSGlBeUdBTTBKZ3dtVngtRXMyVUszaDctcDUtdjBjejQtX0hCeVhyLVZDRk9MZVBMRVRyS2FDQ09PeS1TVlRzWFhrU2hJMnFVcEdyX29OdXU0SU11MGdTNXdScjZQemF4Q21sTFg5b0Zqb09ScWRV?oc=5",
       "source": "Google News: Digital Transformation",
       "summary": "Zenith Live 2020: Beyond the Limits of Legacy Thinking Zscaler",
       "publishedAt": "2026-12-18T03:28:44.000Z",
+      "rank": 6
+    },
+    {
+      "id": "da4e0338abf8fc60",
+      "title": "서강대·한국표준협회, AI 교육·표준화 협약…공동 교육과정 개발 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tUTRiMmpacnVBQjl4dWQ5THFGeXZxZzhlalFha2N5OHVwQXAzQWVveGd0dm5fVDNxVVdtckh5RDB3cGlwV0dyQUhneGhrN0hNZE1HX1BZQlJaRjRJM3hnX3M2YVQ1aTI0Vm11VUVWeHNsWlHSAXdBVV95cUxQdG4wcV9PZkxXVHpwNTcxRDdpSXl4SV85UElBakdxZU45RUpRRmtQZTFGVmJMbjVDei0tUTJYZHU5RjM4TTNqcXVFSWI3QmpxTjdNb0lUZE1IWXBaYk8yX29vVmVGczQ5bUZTZjlMUTM1c0hGR01OOA?oc=5",
+      "source": "Google News: IT standardization",
+      "summary": "서강대·한국표준협회, AI 교육·표준화 협약…공동 교육과정 개발 핀포인트뉴스",
+      "publishedAt": "2026-12-18T02:24:54.000Z",
+      "rank": 7
+    },
+    {
+      "id": "f59622bbe2c0aacd",
+      "title": "'국가 데이터 인프라 고도화' 위세아이텍, 과기정통부 장관 표창 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tSE8wNDRIUzZGajNYOWFiV1VnVnlVWWxIeWptWF9sZFJNSU9nWmZKNEo2d003RnFNMjNrSlk3NGVFalVSNkJOSnY1LWNZbFMyRnNXWDdJWGRraDJjaERielNWdFc5dUdlVFdvOdIBckFVX3lxTE9FTXE0eHhDQnhrUG4zX2dfT2pvYy1ySVJXeWNkS3cyLVQ4Z0JVb00tbUptb3ZveHJyTmhvR1VkMzdEVWpvbVFJZy1fTVo3U3prVl96aDVCZVlGajc0bEswZ2JCaVhrUU9xalpWbzdFMG5zZw?oc=5",
+      "source": "Google News: data quality standard",
+      "summary": "'국가 데이터 인프라 고도화' 위세아이텍, 과기정통부 장관 표창 머니투데이",
+      "publishedAt": "2026-12-18T02:11:08.000Z",
       "rank": 8
     }
   ],
   "videos": [
+    {
+      "id": "62e2e1595922b8a0",
+      "title": "GPT-6.3 Astra for Developers",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
+      "publishedAt": "2026-12-19T17:04:35.000Z",
+      "viewCount": 0
+    },
     {
       "id": "62a2f06148a9d673",
       "title": "What’s new with GPT-6.3 Astra?",
@@ -193,15 +202,6 @@
       "channel": "Bloomberg Technology",
       "thumbnail": "https://i.ytimg.com/vi/p4m3FUATdTQ/hqdefault.jpg",
       "publishedAt": "2026-12-18T19:05:20.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "982cc9aa27ea8faa",
-      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
-      "publishedAt": "2026-12-18T19:00:27.000Z",
       "viewCount": 0
     }
   ],
