@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T05:44:30.383Z",
-  "projectsCheckedAt": "2026-12-22T05:44:30.383Z",
+  "updatedAt": "2026-12-23T04:58:20.919Z",
+  "projectsCheckedAt": "2026-12-23T04:58:20.919Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,46 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-22T05:44:30.383Z",
+    "checkedAt": "2026-12-23T04:58:20.919Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "b1d9f83659e3b0ab",
+      "title": "HSAD, AI 경영시스템 국제표준 ISO/IEC 42001 인증 획득… \"종합광고회사 최초\" - 브랜드브리프",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hOXZaWm9zYkdhMzJFLUdZRVN3Zi1mX0tQSXNiNVNBeVZDak5FTERURUJzZ29PMWNPNmhVOHh5UTV3ZWRDVHY1d2h6T212MmFxdXZKdnpmOTFkNmIwM202aW1BRVB2NU1URzhtTTQ4YUZscVF0MGFYdk9Fc25iZw?oc=5",
+      "source": "Google News: ISO/IEC AI standard",
+      "summary": "HSAD, AI 경영시스템 국제표준 ISO/IEC 42001 인증 획득… \"종합광고회사 최초\" 브랜드브리프",
+      "publishedAt": "2026-12-23T03:21:04.000Z",
+      "rank": 1
+    },
+    {
+      "id": "0881fbadf426d350",
+      "title": "텍스트·이미지·영상으로 쇼츠 제작…오노마에이아이, ISO/IEC 42001 인증 획득 - 뉴스탭",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VTlo2NmxRZ0xHcm1qTVZkRGFSZ3RrejA2YUk1UGcyZUViQmpQS0g0SjlmbXROZ0p5dTVIUFdXdkNyQ190OHpGZnFNX1dGRlZzQnViS281aFRuVzB6aUJBYXM5cDBKam9aVWdjVQ?oc=5",
+      "source": "Google News: ISO IEC AI",
+      "summary": "텍스트·이미지·영상으로 쇼츠 제작…오노마에이아이, ISO/IEC 42001 인증 획득 뉴스탭",
+      "publishedAt": "2026-12-23T02:44:50.000Z",
+      "rank": 2
+    },
+    {
+      "id": "50ffcc6fdbb5d00a",
+      "title": "메가존클라우드, 엔터프라이즈 AI OS ‘AIR Studio v3’ GS 1등급 인증 획득 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYXFDY21SWElvN3JQb3J1TG5QTGEwU1JEeVhIWUZHWFJkV1pyc0hKeHI1YnZHcG1hWmxHdHp6Skt3SWVsVm5jTUNtWEx2aGpZd0MyX1I1RlVCSVo2ZXVjNUtqUHhoci1waEFwVA?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "메가존클라우드, 엔터프라이즈 AI OS ‘AIR Studio v3’ GS 1등급 인증 획득 데일리시큐",
+      "publishedAt": "2026-12-23T01:37:21.000Z",
+      "rank": 3
+    },
+    {
+      "id": "d40cf43d533cb88b",
+      "title": "NOUL Introduces AI Diagnostic Technology to Mexican Government, Targets Latin America - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Mk9HZ0pZcVk3VFBHdjRoTlhQLUFzRlNwdm9tMW9HZXFsekprUFRHVmRyLTJQSm1Hd01NcmdWZk8zWHd1MERaU2xXU1ZCVDdTcnZSWXJaSTNVYTJIZm5fOA?oc=5",
+      "source": "Google News: Digital Transformation",
+      "summary": "NOUL Introduces AI Diagnostic Technology to Mexican Government, Targets Latin America 뉴스1",
+      "publishedAt": "2026-12-23T00:46:14.000Z",
+      "rank": 4
+    },
     {
       "id": "8920d1a40c4a5306",
       "title": "한전KDN, ISO/IEC 42001 인증··· 체계적 관리능력 인정받아 - 일렉트릭파워",
@@ -65,80 +101,71 @@
       "source": "Google News: ISO IEC AI",
       "summary": "한전KDN, ISO/IEC 42001 인증··· 체계적 관리능력 인정받아 일렉트릭파워",
       "publishedAt": "2026-12-22T00:24:00.000Z",
-      "rank": 1
-    },
-    {
-      "id": "16aeef916759d783",
-      "title": "한전KDN, AI 경영시스템 국제표준 ‘ISO/IEC 42001’ 인증 획득 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UX2pmWEgzR2Flam1nVFdLNHdvb1NZdFdLWFpFQWtGYURhVlUwSk9QMVFOYkxrZFF3VFdpaUJIUTRZZ0Zyd1RsMw?oc=5",
-      "source": "Google News: ISO/IEC AI standard",
-      "summary": "한전KDN, AI 경영시스템 국제표준 ‘ISO/IEC 42001’ 인증 획득 브레이크뉴스",
-      "publishedAt": "2026-12-21T15:19:00.000Z",
-      "rank": 2
-    },
-    {
-      "id": "120a75e57bf8c7ce",
-      "title": "‘남극 빙저호 미생물 생존전략 연구’, 국가R&D 우수성과 100선 선정 - 부산일보",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pSGdBaVgzNk51dk9vdnNKLVBCRWk1SGs2Y2ZZNF9Lb25zbW1GN19RZHlqVTZ2ZVBhMkZvTXZ3c2xJajFyVHZ3aDRxUW9fZndzNzgwZnFFNFZOb0RETmxRRGVCXzBtdG44NGgzZWJocmhxR2hE?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "‘남극 빙저호 미생물 생존전략 연구’, 국가R&D 우수성과 100선 선정 부산일보",
-      "publishedAt": "2026-12-22T04:54:47.000Z",
-      "rank": 3
-    },
-    {
-      "id": "f6d3e30b8ee2db57",
-      "title": "KT partners with Pickle, maker of a ‘popular AI agent’…“Telecom infrastructure will help make it reliable” - 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmFadlBPOUZUMldNSWV0X1dRSE51M3ZwSTY2WS1KbVIxY0xHNUpqV3BnZmtPM3JacmZmaFUySkxadE92ejBJaTVIN1ZDOUtwSnJmNGdaRlFBbzJzVHFORmxmTUJtSEVQeHZIYm4wX1VIN1BnVGhKYzRvaWd1RjREQ3V5Y29aLWV4ZE9Vc1FuRVZQcVFkbHhfdkRIQjY4OXFzWU1DRFZHdURCdkY1QVp0SA?oc=5",
-      "source": "Google News: Trustworthy AI",
-      "summary": "KT partners with Pickle, maker of a ‘popular AI agent’…“Telecom infrastructure will help make it reliable” 경향신문",
-      "publishedAt": "2026-12-22T02:04:00.000Z",
-      "rank": 4
-    },
-    {
-      "id": "0bfa5c893cc4d379",
-      "title": "팬데믹 오면 100일 내 국산 백신…정부, 감염병 R&D 전략 확정 - 청년의사",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNF96MDd5VG9rVUdEb3dNYkRPRllLeDFaLTV2cVBVeTdYVFJyOXFzSGZSTmZVVmc1dVBTdGtpc0RoV21BRklCRmFSTTJ0Vjg1Umt1R0ZFclYxUF9DYVpYZE52bnBKTXEwVlNVUmZXTDbSAXRBVV95cUxNemYtd2h0RW11Y2JTcjBSSTVpNHpnRXVyVW9vbTQyaHg2WER5cHdYOXoxVWphRzMzUVZxNnB2SzdESXZzWXpfZXRfOEc3T01mOUo5VjdrcjZQYkpSQjNzSDRVel9PVm93UjZ6bHVBNmU3M29CQg?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "팬데믹 오면 100일 내 국산 백신…정부, 감염병 R&D 전략 확정 청년의사",
-      "publishedAt": "2026-12-21T21:28:35.000Z",
       "rank": 5
     },
     {
-      "id": "854ba37b0ea1a046",
-      "title": "‘제4차 감염병 R&D 추진전략’ 확정 - 병원신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GR0VaSEh1eGlGSDVUTTk5NUMyZ1RiUkM0TEI3NnNvUi1ic19kOXQxZU9rbDdfdi1zNWNoZ1lxeGJWNmNhUl9PVFJUWENrdGRWT2dFb1piRjROUGlQZk5NRTFJMWRvd1FIWFE?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "‘제4차 감염병 R&D 추진전략’ 확정 병원신문",
-      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "id": "06c999d8e1a9844a",
+      "title": "KEPCO Nuclear Fuel Wins ISO 50001 Certification - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDJ1WFhXTnU5eFBXX1hDTnUtaVBEWjFjNndHcFVBM1dWZWRHazdhbkphVDBoZmd3TE91MlZUNTVGWTJHME43aGJidjhFdmRzQnNNbFFVbWRnZTl3bU5WM3d3SHhSX0QybXczdWlybC1ENGFrUVpxbDNYTi1oTm5rOG51Q0wxbE1WQWNTMlAxN1Fzajg?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "KEPCO Nuclear Fuel Wins ISO 50001 Certification Seoul Economic Daily",
+      "publishedAt": "2026-12-22T05:59:31.000Z",
       "rank": 6
     },
     {
-      "id": "9290f6442985629e",
-      "title": "정부, 감염병 R&D 5개년 전략 확정⋯AI로 백신ㆍ치료제 국산화 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3YkUteDZ2ZXlxWEswTE9ScVJCNnFrcnJ1YzRDRF9COUtCS3VUOVNoZ1AyaDFiclhXSjhwNUxFMUZYRXhEbm9EV2M0RFgycXhGd2VQVg?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "정부, 감염병 R&D 5개년 전략 확정⋯AI로 백신ㆍ치료제 국산화 이투데이",
-      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "id": "24b024c375c91185",
+      "title": "효성중공업, 부패방지 국제표준 'ISO 37001' 인증 획득 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XQkI5YzlCekw1QUVsY2ZOLWRDRGx3cEhGUFZKZmFFbXBsOTAtc3R5NnlSVlN0ejV1X0ozRUFOVnlqZw?oc=5",
+      "source": "Google News: International Standardization",
+      "summary": "효성중공업, 부패방지 국제표준 'ISO 37001' 인증 획득 브레이크뉴스",
+      "publishedAt": "2026-12-22T05:51:00.000Z",
       "rank": 7
     },
     {
-      "id": "4e3a8f977958eb65",
-      "title": "﻿Hugel obtains ISO 37001·37301 certification, strengthening its compliance and ethical management - 더바이오",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZHlPZ0Z2XzhaaktLT05OdUwxSWV5Um0zaDIxal95d1ViRW9vdVdhY1dSRi1XcTdURTUzejhFUzZwYjBxdnJyVnRYa1FJdldWd3VPZjd1d2daeHBZcVU4SFpXcVhFYWQ1Ulc4ctIBcEFVX3lxTFA5S1dQcFYtblRVU2lJV2hTTk91NFotSXp6SGJaZ0VmaktEaUdGVjVwUkZWV1o4MHFXS3cxWHo2cWd5Z0VYeTBsWkJjU0YxaXl4bzRkNTdOOWxNcGctWU9VbkpEX3h1OUxLNDNQbk10cjU?oc=5",
-      "source": "Google News: International Standardization",
-      "summary": "Hugel obtains ISO 37001·37301 certification, strengthening its compliance and ethical management 더바이오",
-      "publishedAt": "2026-12-21T07:09:33.000Z",
+      "id": "57bbe7b866d75c90",
+      "title": "반도체 호황 잇는 국가 R&D 전략…메모리·AI·피지컬 AI 연계해야 - 정보통신신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZmRDaFRTT3ZPdnJEbzhnN3c4SU02UkVILVlKVGRrMzBCV1ZQaF9MYzRNeXBYRV9xbm01YmcyN21Gc0hNZkpiM1dXZFdPZDMzRGYwN0JDSEVDU1lKMC1PY3ZrOE45Snln0gFsQVVfeXFMUDY0YUJBSkpaOXVhUkR2NlNoWlZSTnkxZEJIdUZyYl9BMXo1aXRxRlhkRHh0Q2hZY0lCaVV0WGR3NmRBVFQyQ2dOV0JDbXd2RUlFODhEcURkVEF1M0hoZEZtMW1NWF9TenMzN2Zq?oc=5",
+      "source": "Google News: R&D Strategy",
+      "summary": "반도체 호황 잇는 국가 R&D 전략…메모리·AI·피지컬 AI 연계해야 정보통신신문",
+      "publishedAt": "2026-12-22T12:09:40.000Z",
       "rank": 8
     }
   ],
   "videos": [
     {
-      "id": "e419c4991e8ad545",
-      "title": "First Half of SpaceX Double Catch Is Complete",
-      "url": "https://www.youtube.com/watch?v=Wf4d4k324lk",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/Wf4d4k324lk/hqdefault.jpg",
-      "publishedAt": "2026-12-21T21:45:12.000Z",
+      "id": "2b17b952f3b1d3e3",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/LTjFyjJPhA0/hqdefault.jpg",
+      "publishedAt": "2026-12-22T19:48:07.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "92809100ee0da5d9",
+      "title": "What's new in ChatGPT for Financial Services",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
+      "publishedAt": "2026-12-22T19:47:14.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "4c8db99666a711c9",
+      "title": "What's new in Nano Banana 3",
+      "url": "https://www.youtube.com/watch?v=tEteIRs6ma8",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/tEteIRs6ma8/hqdefault.jpg",
+      "publishedAt": "2026-12-22T17:00:15.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "0ee46cac8f761bff",
+      "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+      "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/OPCnNlEWd3o/hqdefault.jpg",
+      "publishedAt": "2026-12-22T00:00:31.000Z",
       "viewCount": 0
     },
     {
@@ -151,15 +178,6 @@
       "viewCount": 0
     },
     {
-      "id": "c50705c379ad6d16",
-      "title": "OpenAI Experimental AI Agent Goes Rogue And Is Shut Down",
-      "url": "https://www.youtube.com/watch?v=jZT7dyP_-Kc",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/jZT7dyP_-Kc/hqdefault.jpg",
-      "publishedAt": "2026-12-21T18:16:19.000Z",
-      "viewCount": 0
-    },
-    {
       "id": "44f2b27a6933db7b",
       "title": "Last One Out | A Skydive Holiday Short",
       "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
@@ -169,39 +187,21 @@
       "viewCount": 0
     },
     {
+      "id": "f91aa10a398e064c",
+      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+      "channel": "Google for Developers",
+      "thumbnail": "https://i.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T17:00:07.000Z",
+      "viewCount": 0
+    },
+    {
       "id": "d677fc976c4e7d63",
       "title": "The future of game development",
       "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
       "channel": "OpenAI",
       "thumbnail": "https://i.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
       "publishedAt": "2026-12-21T14:12:43.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "babc210e03d7033a",
-      "title": "How physicists are using GPT-Ada",
-      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
-      "publishedAt": "2026-12-21T14:12:19.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "81e5d3916d2e4bc0",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
-      "channel": "OpenAI",
-      "thumbnail": "https://i.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
-      "publishedAt": "2026-12-21T14:10:11.000Z",
-      "viewCount": 0
-    },
-    {
-      "id": "86c8a4f2c2fc83b5",
-      "title": "Japan's Cygames Hunts for Next Breakout Hit",
-      "url": "https://www.youtube.com/watch?v=ukQhpi95FbQ",
-      "channel": "Bloomberg Technology",
-      "thumbnail": "https://i.ytimg.com/vi/ukQhpi95FbQ/hqdefault.jpg",
-      "publishedAt": "2026-12-21T06:26:48.000Z",
       "viewCount": 0
     }
   ],
