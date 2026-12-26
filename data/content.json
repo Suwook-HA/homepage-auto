@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:51:17.017Z",
-  "projectsCheckedAt": "2026-12-25T04:51:17.017Z",
+  "updatedAt": "2026-12-26T04:48:09.827Z",
+  "projectsCheckedAt": "2026-12-26T04:48:09.827Z",
   "projectsUpdatedAt": "2026-11-13T05:21:17.733Z",
   "patents": {
     "source": {
@@ -54,10 +54,19 @@
         "assignee": "Electronics And Telecommunications Research Institute"
       }
     ],
-    "checkedAt": "2026-12-25T04:51:17.017Z",
+    "checkedAt": "2026-12-26T04:48:09.827Z",
     "updatedAt": "2026-04-12T02:37:38.572Z"
   },
   "articles": [
+    {
+      "id": "0c427b9b39c6a50b",
+      "title": "A Democratic Alliance to Confront AI Risks - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVJfN1JFaXprazVwbWdzVDZnX2dWekF6M0trdVNBZzMtMndMSUg0akUyMng1VEVkUk01Qk5QN2ZWaTM4NkNMUFdBQVVFRGI5c0JNQjRLRFlweEYzb3owa2lhQmlKa0ZFUWxTbmhubk0ycWhnNGM2N3REODh4ZVJMUTItcVNMeTRNSVk5cQ?oc=5",
+      "source": "Google News: trustworthy AI governance",
+      "summary": "A Democratic Alliance to Confront AI Risks Seoul Economic Daily",
+      "publishedAt": "2026-12-24T20:00:15.000Z",
+      "rank": 1
+    },
     {
       "id": "5b5abfcfb03a9f4f",
       "title": "책임 있는 AI 활용…한전KDN, ISO/IEC 42001 인증 획득 - 에너지타임즈",
@@ -65,7 +74,7 @@
       "source": "Google News: ISO IEC AI",
       "summary": "책임 있는 AI 활용…한전KDN, ISO/IEC 42001 인증 획득 에너지타임즈",
       "publishedAt": "2026-12-24T03:27:00.000Z",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "c19e16c4b60ce309",
@@ -74,7 +83,7 @@
       "source": "Google News: ISO/IEC AI standard",
       "summary": "한국사회보장정보원, AI 경영시스템 국제표준 `ISO/IEC 42001` 인증 획득 디지털데일리",
       "publishedAt": "2026-12-24T00:41:42.000Z",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "d35b954d5c3f945c",
@@ -83,15 +92,6 @@
       "source": "Google News: ISO/IEC AI standard",
       "summary": "AI스페라, 국제표준 정보보호 인증 'ISO 27001' 확보...30개국 글로벌 사업 가속 헬로티",
       "publishedAt": "2026-12-24T02:56:27.000Z",
-      "rank": 3
-    },
-    {
-      "id": "6e2739fc4c6d6f46",
-      "title": "\"생산설비·R&D 자금 숨통 트인다!\"...인천 전략산업 기업에 3조 공급 - 미디어인천신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWEpzMmpJTEFud0NDWGdxY2N4NjNuN0ZPRkRfODlFcEhlck5Dcy1uTHZycVlXeWEwQ0tQclJreHVjZGNxSHZVaEJ0cEZnSzZCckZEUVJPT0x3a1I1UmNsX05pY3NGdjFaSUs0?oc=5",
-      "source": "Google News: R&D Strategy",
-      "summary": "\"생산설비·R&D 자금 숨통 트인다!\"...인천 전략산업 기업에 3조 공급 미디어인천신문",
-      "publishedAt": "2026-12-24T07:11:45.000Z",
       "rank": 4
     },
     {
@@ -113,59 +113,95 @@
       "rank": 6
     },
     {
-      "id": "2238bad9e8837bab",
-      "title": "AI-Generated Fake Citations Surge in Scientific Literature - OECD AI Policy Observatory",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPbDV2UFpIU2pjQWpsYVBxN3FBVkdmUndaZGZsVlRvVHpwTUkxX0NqM1FFNEU1Y0VUZEtUVlc2d25JU05LSG9mcldZODRRX0JORHI2RzJoRQ?oc=5",
-      "source": "Google News: Trustworthy AI",
-      "summary": "AI-Generated Fake Citations Surge in Scientific Literature OECD AI Policy Observatory",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "id": "0881fbadf426d350",
+      "title": "텍스트·이미지·영상으로 쇼츠 제작…오노마에이아이, ISO/IEC 42001 인증 획득 - 뉴스탭",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VTlo2NmxRZ0xHcm1qTVZkRGFSZ3RrejA2YUk1UGcyZUViQmpQS0g0SjlmbXROZ0p5dTVIUFdXdkNyQ190OHpGZnFNX1dGRlZzQnViS281aFRuVzB6aUJBYXM5cDBKam9aVWdjVQ?oc=5",
+      "source": "Google News: ISO IEC AI",
+      "summary": "텍스트·이미지·영상으로 쇼츠 제작…오노마에이아이, ISO/IEC 42001 인증 획득 뉴스탭",
+      "publishedAt": "2026-12-23T02:44:50.000Z",
       "rank": 7
     },
     {
-      "id": "e5bc19e0f1969e39",
-      "title": "BioEngine Achieves EXCiPACT® 2025 GMP Certification at Jinshan Manufacturing Facility - IT비즈뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xSjVicGlCTmdYV3g0dnpsdWdKbGlobmhTXzR0SDdZUGFTNkhFRjVZSEhWMjkyOVQwZXFYUW53blZOUUFBQzRjVUFMOERHck9xZk14U0JfOWFHVmJSbG5kSXlZMmJ5OHBMalBWZA?oc=5",
-      "source": "Google News: data quality standard",
-      "summary": "BioEngine Achieves EXCiPACT® 2025 GMP Certification at Jinshan Manufacturing Facility IT비즈뉴스",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "id": "bcab133faf9f3c06",
+      "title": "Improving frozen seafood quality with polar yeast…KOPRI and Cols Dynamics reveal demonstration results from 10 startups - 벤처스퀘어",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LMTFaLU8xejN6cG45NG9PbFhBbkV6UVpQVS1WQ1hIUDlZNGltX2N5SXdGZXlIeWFjRV9Mb1FBTkZaSzducWJYdFpFbTFFa2JOMEtz?oc=5",
+      "source": "Google News: AI Data Quality",
+      "summary": "Improving frozen seafood quality with polar yeast…KOPRI and Cols Dynamics reveal demonstration results from 10 startups 벤처스퀘어",
+      "publishedAt": "2026-12-23T05:53:10.000Z",
       "rank": 8
     }
   ],
   "videos": [
     {
-      "id": "df178f3fe5cc2e52",
-      "title": "Adapting Teamwork for AI-Assisted Software Development",
-      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
-      "channel": "DeepLearningAI",
-      "thumbnail": "https://i.ytimg.com/vi/vyxYLmHUIj0/hqdefault.jpg",
-      "publishedAt": "2026-12-16T09:00:15.000Z",
+      "id": "6d3adafe9bf3a358",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+      "publishedAt": "2026-12-24T17:00:02.000Z",
       "viewCount": 0
     },
     {
-      "id": "4665293a478f8d61",
-      "title": "Adapting Web Applications for AI Agents",
-      "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
-      "channel": "DeepLearningAI",
-      "thumbnail": "https://i.ytimg.com/vi/P63uTynf5kA/hqdefault.jpg",
-      "publishedAt": "2026-12-09T10:00:19.000Z",
+      "id": "44ece4906f26b77c",
+      "title": "Holiday Fireplace with dots",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+      "publishedAt": "2026-12-23T20:25:21.000Z",
       "viewCount": 0
     },
     {
-      "id": "261fefef9eb11e10",
-      "title": "Tabular Foundation Models for Data Science Agents",
-      "url": "https://www.youtube.com/watch?v=0NbLVdCZHF0",
-      "channel": "DeepLearningAI",
-      "thumbnail": "https://i.ytimg.com/vi/0NbLVdCZHF0/hqdefault.jpg",
-      "publishedAt": "2026-11-11T11:00:19.000Z",
+      "id": "2b17b952f3b1d3e3",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/LTjFyjJPhA0/hqdefault.jpg",
+      "publishedAt": "2026-12-22T19:48:07.000Z",
       "viewCount": 0
     },
     {
-      "id": "6ccc17c4716675a1",
-      "title": "Join Andrew Ng at AI Dev NYC for two days of technical sessions and workshops.",
-      "url": "https://www.youtube.com/watch?v=p1jhV6LlbFY",
-      "channel": "DeepLearningAI",
-      "thumbnail": "https://i.ytimg.com/vi/p1jhV6LlbFY/hqdefault.jpg",
-      "publishedAt": "2026-10-28T15:00:09.000Z",
+      "id": "92809100ee0da5d9",
+      "title": "What's new in ChatGPT for Financial Services",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
+      "publishedAt": "2026-12-22T19:47:14.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "c2959ad57de514a3",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+      "publishedAt": "2026-12-21T19:00:34.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "44f2b27a6933db7b",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T17:25:22.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "d677fc976c4e7d63",
+      "title": "The future of game development",
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+      "publishedAt": "2026-12-21T14:12:43.000Z",
+      "viewCount": 0
+    },
+    {
+      "id": "babc210e03d7033a",
+      "title": "How physicists are using GPT-Ada",
+      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+      "channel": "OpenAI",
+      "thumbnail": "https://i.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
+      "publishedAt": "2026-12-21T14:12:19.000Z",
       "viewCount": 0
     }
   ],
